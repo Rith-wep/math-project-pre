@@ -1,0 +1,888 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "topic-leaves",
+  "records": [
+    {
+      "id": "limits",
+      "parent": "analysis",
+      "concept": "direction and approach",
+      "alignment": "no official grade mapping established",
+      "examples": [
+        {
+          "question": "Q01",
+          "type": "Logarithmic product limit",
+          "methods": [
+            "M01"
+          ],
+          "answerType": "exact scalar",
+          "assumptions": "x>0 eventually, X=1/x→0⁺",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q02",
+          "type": "Remove trigonometric hole",
+          "methods": [
+            "M02"
+          ],
+          "answerType": "exact scalar",
+          "assumptions": "Radians, 1+sin x≠0 off center in a sufficiently small neighborhood",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q03",
+          "type": "Remove radical hole",
+          "methods": [
+            "M03"
+          ],
+          "answerType": "exact scalar",
+          "assumptions": "x≥−6, x≠3, conjugate positive",
+          "difficulty": "multi-stage"
+        },
+        {
+          "question": "Q23",
+          "type": "Limit at positive infinity",
+          "methods": [
+            "M23"
+          ],
+          "answerType": "extended limit",
+          "assumptions": "x→+∞",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q24",
+          "type": "Limit at negative infinity",
+          "methods": [
+            "M24"
+          ],
+          "answerType": "extended limit",
+          "assumptions": "x→−∞",
+          "difficulty": "multi-stage"
+        },
+        {
+          "question": "Q25",
+          "type": "Show oblique asymptote",
+          "methods": [
+            "M25"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "x→+∞ only",
+          "difficulty": "routine or linked"
+        }
+      ]
+    },
+    {
+      "id": "logs",
+      "parent": "analysis",
+      "concept": "exponential and logarithmic functions",
+      "alignment": "no official grade mapping established",
+      "examples": [
+        {
+          "question": "Q01",
+          "type": "Logarithmic product limit",
+          "methods": [
+            "M01"
+          ],
+          "answerType": "exact scalar",
+          "assumptions": "x>0 eventually, X=1/x→0⁺",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q06",
+          "type": "Logarithmic integral",
+          "methods": [
+            "M06"
+          ],
+          "answerType": "exact scalar",
+          "assumptions": "2x+1∈[2,3], continuous and positive",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q22",
+          "type": "Rewrite the function",
+          "methods": [
+            "M22"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "All real x, exp positive",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q23",
+          "type": "Limit at positive infinity",
+          "methods": [
+            "M23"
+          ],
+          "answerType": "extended limit",
+          "assumptions": "x→+∞",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q24",
+          "type": "Limit at negative infinity",
+          "methods": [
+            "M24"
+          ],
+          "answerType": "extended limit",
+          "assumptions": "x→−∞",
+          "difficulty": "multi-stage"
+        },
+        {
+          "question": "Q27",
+          "type": "Compute derivative",
+          "methods": [
+            "M27"
+          ],
+          "answerType": "derivative",
+          "assumptions": "Differentiable on ℝ",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q28",
+          "type": "Critical point and derivative sign table",
+          "methods": [
+            "M28"
+          ],
+          "answerType": "visual with verified data",
+          "assumptions": "Strictly increasing exponential, denominator positive",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q30",
+          "type": "Evaluate maximum",
+          "methods": [
+            "M30"
+          ],
+          "answerType": "exact extremum",
+          "assumptions": "All real x",
+          "difficulty": "routine or linked"
+        }
+      ]
+    },
+    {
+      "id": "trig",
+      "parent": "analysis",
+      "concept": "radian values and identities",
+      "alignment": "no official grade mapping established",
+      "examples": [
+        {
+          "question": "Q02",
+          "type": "Remove trigonometric hole",
+          "methods": [
+            "M02"
+          ],
+          "answerType": "exact scalar",
+          "assumptions": "Radians, 1+sin x≠0 off center in a sufficiently small neighborhood",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q05",
+          "type": "Composite power integral",
+          "methods": [
+            "M05"
+          ],
+          "answerType": "exact scalar",
+          "assumptions": "Radians, continuous on [0,π/2]",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q08",
+          "type": "Trigonometric form of both roots",
+          "methods": [
+            "M08"
+          ],
+          "answerType": "polar pairs",
+          "assumptions": "Nonzero complex values, arguments modulo 2π",
+          "difficulty": "multi-stage"
+        }
+      ]
+    },
+    {
+      "id": "algebra",
+      "parent": "structure",
+      "concept": "equivalent expressions",
+      "alignment": "no official grade mapping established",
+      "examples": [
+        {
+          "question": "Q02",
+          "type": "Remove trigonometric hole",
+          "methods": [
+            "M02"
+          ],
+          "answerType": "exact scalar",
+          "assumptions": "Radians, 1+sin x≠0 off center in a sufficiently small neighborhood",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q03",
+          "type": "Remove radical hole",
+          "methods": [
+            "M03"
+          ],
+          "answerType": "exact scalar",
+          "assumptions": "x≥−6, x≠3, conjugate positive",
+          "difficulty": "multi-stage"
+        },
+        {
+          "question": "Q04",
+          "type": "Definite polynomial integral",
+          "methods": [
+            "M04"
+          ],
+          "answerType": "exact scalar",
+          "assumptions": "Continuous on [0,3]",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q07",
+          "type": "Solve complex quadratic",
+          "methods": [
+            "M07"
+          ],
+          "answerType": "finite complex set",
+          "assumptions": "z∈ℂ, i²=−1",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q17",
+          "type": "Prove ellipse",
+          "methods": [
+            "M17"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "Real coordinates",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q22",
+          "type": "Rewrite the function",
+          "methods": [
+            "M22"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "All real x, exp positive",
+          "difficulty": "routine or linked"
+        }
+      ]
+    },
+    {
+      "id": "integration",
+      "parent": "analysis",
+      "concept": "primitives and accumulated value",
+      "alignment": "no official grade mapping established",
+      "examples": [
+        {
+          "question": "Q04",
+          "type": "Definite polynomial integral",
+          "methods": [
+            "M04"
+          ],
+          "answerType": "exact scalar",
+          "assumptions": "Continuous on [0,3]",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q05",
+          "type": "Composite power integral",
+          "methods": [
+            "M05"
+          ],
+          "answerType": "exact scalar",
+          "assumptions": "Radians, continuous on [0,π/2]",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q06",
+          "type": "Logarithmic integral",
+          "methods": [
+            "M06"
+          ],
+          "answerType": "exact scalar",
+          "assumptions": "2x+1∈[2,3], continuous and positive",
+          "difficulty": "routine or linked"
+        }
+      ]
+    },
+    {
+      "id": "complex",
+      "parent": "structure",
+      "concept": "modulus and argument",
+      "alignment": "no official grade mapping established",
+      "examples": [
+        {
+          "question": "Q07",
+          "type": "Solve complex quadratic",
+          "methods": [
+            "M07"
+          ],
+          "answerType": "finite complex set",
+          "assumptions": "z∈ℂ, i²=−1",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q08",
+          "type": "Trigonometric form of both roots",
+          "methods": [
+            "M08"
+          ],
+          "answerType": "polar pairs",
+          "assumptions": "Nonzero complex values, arguments modulo 2π",
+          "difficulty": "multi-stage"
+        }
+      ]
+    },
+    {
+      "id": "equations",
+      "parent": "structure",
+      "concept": "solution sets",
+      "alignment": "no official grade mapping established",
+      "examples": [
+        {
+          "question": "Q07",
+          "type": "Solve complex quadratic",
+          "methods": [
+            "M07"
+          ],
+          "answerType": "finite complex set",
+          "assumptions": "z∈ℂ, i²=−1",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q20",
+          "type": "General solution of homogeneous ODE",
+          "methods": [
+            "M20"
+          ],
+          "answerType": "two-parameter family",
+          "assumptions": "Twice differentiable real function, linear homogeneous constant coefficients",
+          "difficulty": "multi-stage"
+        }
+      ]
+    },
+    {
+      "id": "probability",
+      "parent": "discrete",
+      "concept": "finite sample spaces",
+      "alignment": "no official grade mapping established",
+      "examples": [
+        {
+          "question": "Q09",
+          "type": "Probability of intact end",
+          "methods": [
+            "M09"
+          ],
+          "answerType": "rational probability",
+          "assumptions": "Each individual ruler equally likely",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q10",
+          "type": "Minimum guaranteeing seven intact",
+          "methods": [
+            "M10"
+          ],
+          "answerType": "minimum integer",
+          "assumptions": "Distinct selections without replacement, unknown defects",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q11",
+          "type": "Both rulers intact",
+          "methods": [
+            "M11"
+          ],
+          "answerType": "rational probability",
+          "assumptions": "Uniform two-subsets without replacement",
+          "difficulty": "routine or linked"
+        }
+      ]
+    },
+    {
+      "id": "counting",
+      "parent": "discrete",
+      "concept": "combinations and worst cases",
+      "alignment": "no official grade mapping established",
+      "examples": [
+        {
+          "question": "Q09",
+          "type": "Probability of intact end",
+          "methods": [
+            "M09"
+          ],
+          "answerType": "rational probability",
+          "assumptions": "Each individual ruler equally likely",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q10",
+          "type": "Minimum guaranteeing seven intact",
+          "methods": [
+            "M10"
+          ],
+          "answerType": "minimum integer",
+          "assumptions": "Distinct selections without replacement, unknown defects",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q11",
+          "type": "Both rulers intact",
+          "methods": [
+            "M11"
+          ],
+          "answerType": "rational probability",
+          "assumptions": "Uniform two-subsets without replacement",
+          "difficulty": "routine or linked"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "parent": "reasoning",
+      "concept": "sufficiency, necessity and uniqueness",
+      "alignment": "no official grade mapping established",
+      "examples": [
+        {
+          "question": "Q10",
+          "type": "Minimum guaranteeing seven intact",
+          "methods": [
+            "M10"
+          ],
+          "answerType": "minimum integer",
+          "assumptions": "Distinct selections without replacement, unknown defects",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q12",
+          "type": "Prove non-collinearity",
+          "methods": [
+            "M12"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "Cartesian orthonormal coordinates in ℝ³",
+          "difficulty": "multi-stage"
+        },
+        {
+          "question": "Q13",
+          "type": "Prove right angle by lengths",
+          "methods": [
+            "M13"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "Distinct non-collinear points, Euclidean metric",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q15",
+          "type": "Alternative right-angle proof",
+          "methods": [
+            "M15"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "Nonzero adjacent vectors",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q17",
+          "type": "Prove ellipse",
+          "methods": [
+            "M17"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "Real coordinates",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q33",
+          "type": "Existence and uniqueness on a closed interval",
+          "methods": [
+            "M33"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "Continuous and strictly increasing there",
+          "difficulty": "multi-stage"
+        }
+      ]
+    },
+    {
+      "id": "vectors",
+      "parent": "geometry",
+      "concept": "Euclidean geometry in space",
+      "alignment": "no official grade mapping established",
+      "examples": [
+        {
+          "question": "Q12",
+          "type": "Prove non-collinearity",
+          "methods": [
+            "M12"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "Cartesian orthonormal coordinates in ℝ³",
+          "difficulty": "multi-stage"
+        },
+        {
+          "question": "Q13",
+          "type": "Prove right angle by lengths",
+          "methods": [
+            "M13"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "Distinct non-collinear points, Euclidean metric",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q14",
+          "type": "Area using perpendicular legs",
+          "methods": [
+            "M14"
+          ],
+          "answerType": "exact area",
+          "assumptions": "Right angle at C established",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q15",
+          "type": "Alternative right-angle proof",
+          "methods": [
+            "M15"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "Nonzero adjacent vectors",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q16",
+          "type": "Alternative area proof",
+          "methods": [
+            "M16"
+          ],
+          "answerType": "exact area",
+          "assumptions": "Adjacent displacements, orthonormal frame",
+          "difficulty": "multi-stage"
+        }
+      ]
+    },
+    {
+      "id": "conics",
+      "parent": "geometry",
+      "concept": "analytic geometry of ellipses",
+      "alignment": "no official grade mapping established",
+      "examples": [
+        {
+          "question": "Q17",
+          "type": "Prove ellipse",
+          "methods": [
+            "M17"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "Real coordinates",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q18",
+          "type": "Axes, center and vertices",
+          "methods": [
+            "M18"
+          ],
+          "answerType": "lengths and ordered points",
+          "assumptions": "a=3 along y, b=2 along x",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q19",
+          "type": "Construct ellipse",
+          "methods": [
+            "M19"
+          ],
+          "answerType": "visual with verified data",
+          "assumptions": "Equal scales, real locus",
+          "difficulty": "routine or linked"
+        }
+      ]
+    },
+    {
+      "id": "ode",
+      "parent": "analysis",
+      "concept": "linear differential equations",
+      "alignment": "no official grade mapping established",
+      "examples": [
+        {
+          "question": "Q20",
+          "type": "General solution of homogeneous ODE",
+          "methods": [
+            "M20"
+          ],
+          "answerType": "two-parameter family",
+          "assumptions": "Twice differentiable real function, linear homogeneous constant coefficients",
+          "difficulty": "multi-stage"
+        },
+        {
+          "question": "Q21",
+          "type": "Particular solution with two point constraints",
+          "methods": [
+            "M21"
+          ],
+          "answerType": "particular function",
+          "assumptions": "Derivative evaluated at 1, value at 0",
+          "difficulty": "multi-stage"
+        }
+      ]
+    },
+    {
+      "id": "systems",
+      "parent": "structure",
+      "concept": "simultaneous constraints",
+      "alignment": "no official grade mapping established",
+      "examples": [
+        {
+          "question": "Q21",
+          "type": "Particular solution with two point constraints",
+          "methods": [
+            "M21"
+          ],
+          "answerType": "particular function",
+          "assumptions": "Derivative evaluated at 1, value at 0",
+          "difficulty": "multi-stage"
+        }
+      ]
+    },
+    {
+      "id": "differentiation",
+      "parent": "analysis",
+      "concept": "derivatives and slopes",
+      "alignment": "no official grade mapping established",
+      "examples": [
+        {
+          "question": "Q21",
+          "type": "Particular solution with two point constraints",
+          "methods": [
+            "M21"
+          ],
+          "answerType": "particular function",
+          "assumptions": "Derivative evaluated at 1, value at 0",
+          "difficulty": "multi-stage"
+        },
+        {
+          "question": "Q27",
+          "type": "Compute derivative",
+          "methods": [
+            "M27"
+          ],
+          "answerType": "derivative",
+          "assumptions": "Differentiable on ℝ",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q29",
+          "type": "Monotonicity intervals",
+          "methods": [
+            "M29"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "Continuous and differentiable on ℝ",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q32",
+          "type": "Tangent at abscissa zero",
+          "methods": [
+            "M32"
+          ],
+          "answerType": "line equation",
+          "assumptions": "f differentiable at 0",
+          "difficulty": "routine or linked"
+        }
+      ]
+    },
+    {
+      "id": "functions",
+      "parent": "analysis",
+      "concept": "domain and representation",
+      "alignment": "no official grade mapping established",
+      "examples": [
+        {
+          "question": "Q22",
+          "type": "Rewrite the function",
+          "methods": [
+            "M22"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "All real x, exp positive",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q34",
+          "type": "Construct curve and two lines",
+          "methods": [
+            "M34"
+          ],
+          "answerType": "visual with verified data",
+          "assumptions": "Real x, finite viewing window",
+          "difficulty": "multi-stage"
+        }
+      ]
+    },
+    {
+      "id": "study",
+      "parent": "analysis",
+      "concept": "complete function study",
+      "alignment": "no official grade mapping established",
+      "examples": [
+        {
+          "question": "Q23",
+          "type": "Limit at positive infinity",
+          "methods": [
+            "M23"
+          ],
+          "answerType": "extended limit",
+          "assumptions": "x→+∞",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q24",
+          "type": "Limit at negative infinity",
+          "methods": [
+            "M24"
+          ],
+          "answerType": "extended limit",
+          "assumptions": "x→−∞",
+          "difficulty": "multi-stage"
+        },
+        {
+          "question": "Q25",
+          "type": "Show oblique asymptote",
+          "methods": [
+            "M25"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "x→+∞ only",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q26",
+          "type": "Relative position",
+          "methods": [
+            "M26"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "All real x",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q28",
+          "type": "Critical point and derivative sign table",
+          "methods": [
+            "M28"
+          ],
+          "answerType": "visual with verified data",
+          "assumptions": "Strictly increasing exponential, denominator positive",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q29",
+          "type": "Monotonicity intervals",
+          "methods": [
+            "M29"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "Continuous and differentiable on ℝ",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q30",
+          "type": "Evaluate maximum",
+          "methods": [
+            "M30"
+          ],
+          "answerType": "exact extremum",
+          "assumptions": "All real x",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q31",
+          "type": "Build variation table",
+          "methods": [
+            "M31"
+          ],
+          "answerType": "visual with verified data",
+          "assumptions": "Whole real line",
+          "difficulty": "multi-stage"
+        },
+        {
+          "question": "Q32",
+          "type": "Tangent at abscissa zero",
+          "methods": [
+            "M32"
+          ],
+          "answerType": "line equation",
+          "assumptions": "f differentiable at 0",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q33",
+          "type": "Existence and uniqueness on a closed interval",
+          "methods": [
+            "M33"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "Continuous and strictly increasing there",
+          "difficulty": "multi-stage"
+        },
+        {
+          "question": "Q34",
+          "type": "Construct curve and two lines",
+          "methods": [
+            "M34"
+          ],
+          "answerType": "visual with verified data",
+          "assumptions": "Real x, finite viewing window",
+          "difficulty": "multi-stage"
+        }
+      ]
+    },
+    {
+      "id": "inequalities",
+      "parent": "structure",
+      "concept": "ordering and signs",
+      "alignment": "no official grade mapping established",
+      "examples": [
+        {
+          "question": "Q26",
+          "type": "Relative position",
+          "methods": [
+            "M26"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "All real x",
+          "difficulty": "routine or linked"
+        },
+        {
+          "question": "Q28",
+          "type": "Critical point and derivative sign table",
+          "methods": [
+            "M28"
+          ],
+          "answerType": "visual with verified data",
+          "assumptions": "Strictly increasing exponential, denominator positive",
+          "difficulty": "routine or linked"
+        }
+      ]
+    },
+    {
+      "id": "continuity",
+      "parent": "analysis",
+      "concept": "intermediate values",
+      "alignment": "no official grade mapping established",
+      "examples": [
+        {
+          "question": "Q33",
+          "type": "Existence and uniqueness on a closed interval",
+          "methods": [
+            "M33"
+          ],
+          "answerType": "identity or justified conclusion",
+          "assumptions": "Continuous and strictly increasing there",
+          "difficulty": "multi-stage"
+        }
+      ]
+    }
+  ]
+}

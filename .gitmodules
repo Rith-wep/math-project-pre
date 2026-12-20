@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = ../Math-Vision.git
+[submodule "backend"]
+	path = backend
+	url = ../Math-Vision-Backend.git
