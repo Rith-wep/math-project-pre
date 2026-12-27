@@ -1,0 +1,5 @@
+{
+  "name":"mathvision-bench","private":true,"type":"module",
+  "engines":{"node":">=25.7.0"},
+  "scripts":{"test":"node --test tests/*.test.js","bench":"node cli.js","validate":"node cli.js validate","gate":"npm test && node cli.js gate","compare":"node cli.js compare"}
+}

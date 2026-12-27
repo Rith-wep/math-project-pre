@@ -1,0 +1,15 @@
+{
+  "label": "Illustration only. Synthetic sign error injected into an in-memory copy.",
+  "transitions": [
+    {
+      "id": "T001",
+      "from": "CORRECT_COMPLETE",
+      "to": "INCORRECT",
+      "before": [],
+      "after": [
+        "HIGH_CONFIDENCE"
+      ]
+    }
+  ],
+  "gate": "rejected"
+}

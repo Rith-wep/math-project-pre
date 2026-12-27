@@ -1,0 +1,602 @@
+[
+  {
+    "q": "6x^2-23x=4",
+    "answer": "-1/6,4",
+    "domain": "R",
+    "check": "Δ=625"
+  },
+  {
+    "q": "lim x->0 sin(12x)/sin(13x)",
+    "answer": "12/13",
+    "domain": "radians, x≠0",
+    "check": "sin(13x)"
+  },
+  {
+    "q": "lim x->0 (sqrt(1+10x)-1)/x",
+    "answer": "5",
+    "domain": "1+10x≥0, x≠0",
+    "check": "√"
+  },
+  {
+    "q": "lim x->6 (x^3-216)/(x-6)",
+    "answer": "108",
+    "domain": "x≠6",
+    "check": "x²"
+  },
+  {
+    "q": "z^2=-1681 over C",
+    "answer": "-41i,41i",
+    "domain": "C",
+    "check": "41i"
+  },
+  {
+    "q": "y'+5y=0, y(0)=4",
+    "answer": "4exp(-5x)",
+    "domain": "R",
+    "check": "y(0)"
+  },
+  {
+    "q": "មានសៀវភៅ 4 ក្បាល ទិញបន្ថែម 6 ក្បាល តើសរុបប៉ុន្មាន?",
+    "answer": "10 ក្បាល",
+    "domain": "N",
+    "check": "4+6"
+  },
+  {
+    "q": "f(x)=x^2+6 ក) រក f(4) ខ) យកលទ្ធផល ក បូក 5",
+    "answer": "22;27",
+    "domain": "R",
+    "check": "f(4)"
+  },
+  {
+    "q": "solve ax=55 over R",
+    "answer": "55/a if a≠0 else empty",
+    "domain": "a real",
+    "check": "a=0"
+  },
+  {
+    "q": "ចូរគណនា 4×6+5",
+    "answer": "29",
+    "domain": "R",
+    "check": "24"
+  },
+  {
+    "q": "7x^2-34x=5",
+    "answer": "-1/7,5",
+    "domain": "R",
+    "check": "Δ=1296"
+  },
+  {
+    "q": "lim x->0 sin(15x)/sin(16x)",
+    "answer": "15/16",
+    "domain": "radians, x≠0",
+    "check": "sin(16x)"
+  },
+  {
+    "q": "lim x->0 (sqrt(1+12x)-1)/x",
+    "answer": "6",
+    "domain": "1+12x≥0, x≠0",
+    "check": "√"
+  },
+  {
+    "q": "lim x->7 (x^3-343)/(x-7)",
+    "answer": "147",
+    "domain": "x≠7",
+    "check": "x²"
+  },
+  {
+    "q": "z^2=-1764 over C",
+    "answer": "-42i,42i",
+    "domain": "C",
+    "check": "42i"
+  },
+  {
+    "q": "y'+6y=0, y(0)=5",
+    "answer": "5exp(-6x)",
+    "domain": "R",
+    "check": "y(0)"
+  },
+  {
+    "q": "មានសៀវភៅ 5 ក្បាល ទិញបន្ថែម 7 ក្បាល តើសរុបប៉ុន្មាន?",
+    "answer": "12 ក្បាល",
+    "domain": "N",
+    "check": "5+7"
+  },
+  {
+    "q": "f(x)=x^2+7 ក) រក f(5) ខ) យកលទ្ធផល ក បូក 6",
+    "answer": "32;38",
+    "domain": "R",
+    "check": "f(5)"
+  },
+  {
+    "q": "solve ax=56 over R",
+    "answer": "56/a if a≠0 else empty",
+    "domain": "a real",
+    "check": "a=0"
+  },
+  {
+    "q": "ចូរគណនា 5×7+6",
+    "answer": "41",
+    "domain": "R",
+    "check": "35"
+  },
+  {
+    "q": "8x^2-47x=6",
+    "answer": "-1/8,6",
+    "domain": "R",
+    "check": "Δ=2401"
+  },
+  {
+    "q": "lim x->0 sin(18x)/sin(19x)",
+    "answer": "18/19",
+    "domain": "radians, x≠0",
+    "check": "sin(19x)"
+  },
+  {
+    "q": "lim x->0 (sqrt(1+78x)-1)/x",
+    "answer": "39",
+    "domain": "1+78x≥0, x≠0",
+    "check": "√"
+  },
+  {
+    "q": "lim x->8 (x^3-512)/(x-8)",
+    "answer": "192",
+    "domain": "x≠8",
+    "check": "x²"
+  },
+  {
+    "q": "z^2=-1849 over C",
+    "answer": "-43i,43i",
+    "domain": "C",
+    "check": "43i"
+  },
+  {
+    "q": "y'+7y=0, y(0)=6",
+    "answer": "6exp(-7x)",
+    "domain": "R",
+    "check": "y(0)"
+  },
+  {
+    "q": "មានសៀវភៅ 6 ក្បាល ទិញបន្ថែម 8 ក្បាល តើសរុបប៉ុន្មាន?",
+    "answer": "14 ក្បាល",
+    "domain": "N",
+    "check": "6+8"
+  },
+  {
+    "q": "f(x)=x^2+8 ក) រក f(6) ខ) យកលទ្ធផល ក បូក 7",
+    "answer": "44;51",
+    "domain": "R",
+    "check": "f(6)"
+  },
+  {
+    "q": "solve ax=57 over R",
+    "answer": "57/a if a≠0 else empty",
+    "domain": "a real",
+    "check": "a=0"
+  },
+  {
+    "q": "ចូរគណនា 6×8+7",
+    "answer": "55",
+    "domain": "R",
+    "check": "48"
+  },
+  {
+    "q": "9x^2-62x=7",
+    "answer": "-1/9,7",
+    "domain": "R",
+    "check": "Δ=4096"
+  },
+  {
+    "q": "lim x->0 sin(21x)/sin(22x)",
+    "answer": "21/22",
+    "domain": "radians, x≠0",
+    "check": "sin(22x)"
+  },
+  {
+    "q": "lim x->0 (sqrt(1+16x)-1)/x",
+    "answer": "8",
+    "domain": "1+16x≥0, x≠0",
+    "check": "√"
+  },
+  {
+    "q": "lim x->9 (x^3-729)/(x-9)",
+    "answer": "243",
+    "domain": "x≠9",
+    "check": "x²"
+  },
+  {
+    "q": "z^2=-1936 over C",
+    "answer": "-44i,44i",
+    "domain": "C",
+    "check": "44i"
+  },
+  {
+    "q": "y'+8y=0, y(0)=7",
+    "answer": "7exp(-8x)",
+    "domain": "R",
+    "check": "y(0)"
+  },
+  {
+    "q": "មានសៀវភៅ 7 ក្បាល ទិញបន្ថែម 9 ក្បាល តើសរុបប៉ុន្មាន?",
+    "answer": "16 ក្បាល",
+    "domain": "N",
+    "check": "7+9"
+  },
+  {
+    "q": "f(x)=x^2+9 ក) រក f(7) ខ) យកលទ្ធផល ក បូក 8",
+    "answer": "58;66",
+    "domain": "R",
+    "check": "f(7)"
+  },
+  {
+    "q": "solve ax=58 over R",
+    "answer": "58/a if a≠0 else empty",
+    "domain": "a real",
+    "check": "a=0"
+  },
+  {
+    "q": "ចូរគណនា 7×9+8",
+    "answer": "71",
+    "domain": "R",
+    "check": "63"
+  },
+  {
+    "q": "10x^2-79x=8",
+    "answer": "-1/10,8",
+    "domain": "R",
+    "check": "Δ=6561"
+  },
+  {
+    "q": "lim x->0 sin(24x)/sin(25x)",
+    "answer": "24/25",
+    "domain": "radians, x≠0",
+    "check": "sin(25x)"
+  },
+  {
+    "q": "lim x->0 (sqrt(1+18x)-1)/x",
+    "answer": "9",
+    "domain": "1+18x≥0, x≠0",
+    "check": "√"
+  },
+  {
+    "q": "lim x->10 (x^3-1000)/(x-10)",
+    "answer": "300",
+    "domain": "x≠10",
+    "check": "x²"
+  },
+  {
+    "q": "z^2=-2025 over C",
+    "answer": "-45i,45i",
+    "domain": "C",
+    "check": "45i"
+  },
+  {
+    "q": "y'+9y=0, y(0)=8",
+    "answer": "8exp(-9x)",
+    "domain": "R",
+    "check": "y(0)"
+  },
+  {
+    "q": "មានសៀវភៅ 8 ក្បាល ទិញបន្ថែម 10 ក្បាល តើសរុបប៉ុន្មាន?",
+    "answer": "18 ក្បាល",
+    "domain": "N",
+    "check": "8+10"
+  },
+  {
+    "q": "f(x)=x^2+10 ក) រក f(8) ខ) យកលទ្ធផល ក បូក 9",
+    "answer": "74;83",
+    "domain": "R",
+    "check": "f(8)"
+  },
+  {
+    "q": "solve ax=59 over R",
+    "answer": "59/a if a≠0 else empty",
+    "domain": "a real",
+    "check": "a=0"
+  },
+  {
+    "q": "ចូរគណនា 8×10+9",
+    "answer": "89",
+    "domain": "R",
+    "check": "80"
+  },
+  {
+    "q": "11x^2-98x=9",
+    "answer": "-1/11,9",
+    "domain": "R",
+    "check": "Δ=10000"
+  },
+  {
+    "q": "lim x->0 sin(27x)/sin(28x)",
+    "answer": "27/28",
+    "domain": "radians, x≠0",
+    "check": "sin(28x)"
+  },
+  {
+    "q": "lim x->0 (sqrt(1+20x)-1)/x",
+    "answer": "10",
+    "domain": "1+20x≥0, x≠0",
+    "check": "√"
+  },
+  {
+    "q": "lim x->11 (x^3-1331)/(x-11)",
+    "answer": "363",
+    "domain": "x≠11",
+    "check": "x²"
+  },
+  {
+    "q": "z^2=-2116 over C",
+    "answer": "-46i,46i",
+    "domain": "C",
+    "check": "46i"
+  },
+  {
+    "q": "y'+10y=0, y(0)=9",
+    "answer": "9exp(-10x)",
+    "domain": "R",
+    "check": "y(0)"
+  },
+  {
+    "q": "មានសៀវភៅ 9 ក្បាល ទិញបន្ថែម 11 ក្បាល តើសរុបប៉ុន្មាន?",
+    "answer": "20 ក្បាល",
+    "domain": "N",
+    "check": "9+11"
+  },
+  {
+    "q": "f(x)=x^2+11 ក) រក f(9) ខ) យកលទ្ធផល ក បូក 10",
+    "answer": "92;102",
+    "domain": "R",
+    "check": "f(9)"
+  },
+  {
+    "q": "solve ax=60 over R",
+    "answer": "60/a if a≠0 else empty",
+    "domain": "a real",
+    "check": "a=0"
+  },
+  {
+    "q": "ចូរគណនា 9×11+10",
+    "answer": "109",
+    "domain": "R",
+    "check": "99"
+  },
+  {
+    "q": "12x^2-119x=10",
+    "answer": "-1/12,10",
+    "domain": "R",
+    "check": "Δ=14641"
+  },
+  {
+    "q": "lim x->0 sin(30x)/sin(31x)",
+    "answer": "30/31",
+    "domain": "radians, x≠0",
+    "check": "sin(31x)"
+  },
+  {
+    "q": "lim x->0 (sqrt(1+22x)-1)/x",
+    "answer": "11",
+    "domain": "1+22x≥0, x≠0",
+    "check": "√"
+  },
+  {
+    "q": "lim x->12 (x^3-1728)/(x-12)",
+    "answer": "432",
+    "domain": "x≠12",
+    "check": "x²"
+  },
+  {
+    "q": "z^2=-2209 over C",
+    "answer": "-47i,47i",
+    "domain": "C",
+    "check": "47i"
+  },
+  {
+    "q": "y'+11y=0, y(0)=10",
+    "answer": "10exp(-11x)",
+    "domain": "R",
+    "check": "y(0)"
+  },
+  {
+    "q": "មានសៀវភៅ 10 ក្បាល ទិញបន្ថែម 12 ក្បាល តើសរុបប៉ុន្មាន?",
+    "answer": "22 ក្បាល",
+    "domain": "N",
+    "check": "10+12"
+  },
+  {
+    "q": "f(x)=x^2+12 ក) រក f(10) ខ) យកលទ្ធផល ក បូក 11",
+    "answer": "112;123",
+    "domain": "R",
+    "check": "f(10)"
+  },
+  {
+    "q": "solve ax=61 over R",
+    "answer": "61/a if a≠0 else empty",
+    "domain": "a real",
+    "check": "a=0"
+  },
+  {
+    "q": "ចូរគណនា 10×12+11",
+    "answer": "131",
+    "domain": "R",
+    "check": "120"
+  },
+  {
+    "q": "13x^2-142x=11",
+    "answer": "-1/13,11",
+    "domain": "R",
+    "check": "Δ=20736"
+  },
+  {
+    "q": "lim x->0 sin(33x)/sin(34x)",
+    "answer": "33/34",
+    "domain": "radians, x≠0",
+    "check": "sin(34x)"
+  },
+  {
+    "q": "lim x->0 (sqrt(1+24x)-1)/x",
+    "answer": "12",
+    "domain": "1+24x≥0, x≠0",
+    "check": "√"
+  },
+  {
+    "q": "lim x->29 (x^3-24389)/(x-29)",
+    "answer": "2523",
+    "domain": "x≠29",
+    "check": "x²"
+  },
+  {
+    "q": "z^2=-2304 over C",
+    "answer": "-48i,48i",
+    "domain": "C",
+    "check": "48i"
+  },
+  {
+    "q": "y'+12y=0, y(0)=11",
+    "answer": "11exp(-12x)",
+    "domain": "R",
+    "check": "y(0)"
+  },
+  {
+    "q": "មានសៀវភៅ 11 ក្បាល ទិញបន្ថែម 13 ក្បាល តើសរុបប៉ុន្មាន?",
+    "answer": "24 ក្បាល",
+    "domain": "N",
+    "check": "11+13"
+  },
+  {
+    "q": "f(x)=x^2+13 ក) រក f(11) ខ) យកលទ្ធផល ក បូក 12",
+    "answer": "134;146",
+    "domain": "R",
+    "check": "f(11)"
+  },
+  {
+    "q": "solve ax=62 over R",
+    "answer": "62/a if a≠0 else empty",
+    "domain": "a real",
+    "check": "a=0"
+  },
+  {
+    "q": "ចូរគណនា 11×13+12",
+    "answer": "155",
+    "domain": "R",
+    "check": "143"
+  },
+  {
+    "q": "lim x->0 (1-cos(18x))/x^2",
+    "answer": "162",
+    "domain": "radians, x≠0",
+    "check": "sin"
+  },
+  {
+    "q": "lim x->0 abs(7x)/x",
+    "answer": "DNE",
+    "domain": "x≠0",
+    "check": "-7"
+  },
+  {
+    "q": "lim x->0 sin(13x)/(17x)",
+    "answer": "13/17",
+    "domain": "radians, x≠0",
+    "check": "sin"
+  },
+  {
+    "q": "integrate x^2 from -7 to 4",
+    "answer": "407/3",
+    "domain": "[-7,4]",
+    "check": "343"
+  },
+  {
+    "q": "integrate 1/(x-61)",
+    "answer": "ln|x-61|+C",
+    "domain": "x≠61",
+    "check": "du"
+  },
+  {
+    "q": "integrate 34x/(17x^2+53)",
+    "answer": "ln(17x^2+53)+C",
+    "domain": "R",
+    "check": "34x"
+  },
+  {
+    "q": "d/dx(x^64 sin(x))",
+    "answer": "64x^63 sin(x)+x^64 cos(x)",
+    "domain": "R",
+    "check": "64x^63"
+  },
+  {
+    "q": "ដោះស្រាយសមីការ x^2=២២៥ បើ x>0",
+    "answer": "15",
+    "domain": "x>0",
+    "check": "-15"
+  },
+  {
+    "q": "two draws without replacement from 8 red and 9 blue, both red?",
+    "answer": "7/34",
+    "domain": "without replacement",
+    "check": "7/16"
+  },
+  {
+    "q": "two draws without replacement from 1 red and 7 blue, both red?",
+    "answer": "0",
+    "domain": "without replacement",
+    "check": "0/7"
+  },
+  {
+    "q": "distance from (3,4) to line 3x+4y=10",
+    "answer": "3",
+    "domain": "R²",
+    "check": "15"
+  },
+  {
+    "q": "y''+16y'+64y=0",
+    "answer": "(C1+C2 x)exp(-8x)",
+    "domain": "R",
+    "check": "-8"
+  },
+  {
+    "q": "(3+2i)/(1-i)",
+    "answer": "1/2+5i/2",
+    "domain": "C",
+    "check": "2"
+  },
+  {
+    "q": "សូមគណនា ១២+៩×៣",
+    "answer": "39",
+    "domain": "R",
+    "check": "27"
+  },
+  {
+    "q": "គណនា ៨+៩ និង ៣×៧",
+    "answer": "17;21",
+    "domain": "R",
+    "check": "17"
+  },
+  {
+    "q": "4t²-5t=6",
+    "answer": "-3/4,2",
+    "domain": "R",
+    "check": "Δ=121"
+  },
+  {
+    "q": "lim x->4 (sqrt(x)-2)/(x-4)",
+    "answer": "1/4",
+    "domain": "x≥0, x≠4",
+    "check": "√"
+  },
+  {
+    "q": "សៀវភៅ ៩ ក្បាល ចែកឱ្យមិត្ត ៤ ក្បាល នៅសល់ប៉ុន្មាន?",
+    "answer": "5 ក្បាល",
+    "domain": "N",
+    "check": "9-4"
+  },
+  {
+    "q": "solve (x-8)(x+11)=0",
+    "answer": "-11,8",
+    "domain": "R",
+    "check": "-11"
+  },
+  {
+    "q": "variation(-3,18,1)",
+    "answer": "maximum at (3,28)",
+    "domain": "R",
+    "check": "-6"
+  }
+]

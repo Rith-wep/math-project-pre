@@ -1,0 +1,1317 @@
+{
+  "tasks": [
+    {
+      "category": "limits",
+      "q": "lim x->0 sin(74x)/x",
+      "value": "74",
+      "domain": "radians, x≠0",
+      "method": "sine",
+      "steps": [
+        "u=74x → 0, 74 sin(u)/u → 74 · 1"
+      ]
+    },
+    {
+      "category": "derivatives",
+      "q": "d/dx(x^21 sin(x))",
+      "value": "21x^20 sin(x)+x^21 cos(x)",
+      "domain": "R",
+      "method": "product",
+      "steps": [
+        "(uv)′=u′v+uv′, u′=21x^20, v′=cos(x)"
+      ]
+    },
+    {
+      "category": "integrals",
+      "q": "integrate cos(21x)",
+      "value": "sin(21x)/(21)+C",
+      "domain": "R",
+      "method": "substitution",
+      "steps": [
+        "u=21x, du=21 dx, (1/21) ∫ cos(u) du"
+      ]
+    },
+    {
+      "category": "complex",
+      "q": "x^2+441=0 over C",
+      "value": "-21i,21i",
+      "domain": "C",
+      "method": "imaginary",
+      "steps": [
+        "(x−21i)(x+21i)=0"
+      ]
+    },
+    {
+      "category": "geometry",
+      "q": "dot(21,-3,7,4,24,-2)",
+      "value": "-2",
+      "domain": "R³",
+      "method": "scalar",
+      "steps": [
+        "(21)·(4) + (-3)·(24) + (7)·(-2)"
+      ]
+    },
+    {
+      "category": "statistics",
+      "q": "mean(21,23,28)",
+      "value": "24",
+      "domain": "finite sample",
+      "method": "average",
+      "steps": [
+        "Σx=72, n=3, mean=Σx/n"
+      ]
+    },
+    {
+      "category": "ode",
+      "q": "ode(45,504)",
+      "value": "C1 exp(-24x)+C2 exp(-21x)",
+      "domain": "R",
+      "method": "characteristic",
+      "steps": [
+        "r²+(45)r+(504)=0, Δ=9, r=(-45±√9)/2"
+      ]
+    },
+    {
+      "category": "analysis",
+      "q": "variation(1,-4,-12)",
+      "value": "minimum at (2,-16)",
+      "domain": "R",
+      "method": "quadratic",
+      "steps": [
+        "f′(x)=2x+(-4), f′(2)=0, f″=2",
+        "x: -∞ | 2 | +∞, f′: - | 0 | +, f: +∞ | -16 | +∞"
+      ]
+    },
+    {
+      "category": "algebra",
+      "q": "x^2+45x+504=0",
+      "value": "-24,-21",
+      "domain": "R",
+      "method": "factor",
+      "steps": [
+        "(2x+(45))²=9, 2x+(45)=±√9"
+      ]
+    },
+    {
+      "category": "limits",
+      "q": "lim x->0 sin(77x)/x",
+      "value": "77",
+      "domain": "radians, x≠0",
+      "method": "sine",
+      "steps": [
+        "u=77x → 0, 77 sin(u)/u → 77 · 1"
+      ]
+    },
+    {
+      "category": "derivatives",
+      "q": "d/dx(x^22 sin(x))",
+      "value": "22x^21 sin(x)+x^22 cos(x)",
+      "domain": "R",
+      "method": "product",
+      "steps": [
+        "(uv)′=u′v+uv′, u′=22x^21, v′=cos(x)"
+      ]
+    },
+    {
+      "category": "integrals",
+      "q": "integrate cos(22x)",
+      "value": "sin(22x)/(22)+C",
+      "domain": "R",
+      "method": "substitution",
+      "steps": [
+        "u=22x, du=22 dx, (1/22) ∫ cos(u) du"
+      ]
+    },
+    {
+      "category": "complex",
+      "q": "x^2+484=0 over C",
+      "value": "-22i,22i",
+      "domain": "C",
+      "method": "imaginary",
+      "steps": [
+        "(x−22i)(x+22i)=0"
+      ]
+    },
+    {
+      "category": "geometry",
+      "q": "dot(22,-3,7,4,25,-2)",
+      "value": "-1",
+      "domain": "R³",
+      "method": "scalar",
+      "steps": [
+        "(22)·(4) + (-3)·(25) + (7)·(-2)"
+      ]
+    },
+    {
+      "category": "statistics",
+      "q": "mean(22,24,29)",
+      "value": "25",
+      "domain": "finite sample",
+      "method": "average",
+      "steps": [
+        "Σx=75, n=3, mean=Σx/n"
+      ]
+    },
+    {
+      "category": "ode",
+      "q": "ode(47,550)",
+      "value": "C1 exp(-25x)+C2 exp(-22x)",
+      "domain": "R",
+      "method": "characteristic",
+      "steps": [
+        "r²+(47)r+(550)=0, Δ=9, r=(-47±√9)/2"
+      ]
+    },
+    {
+      "category": "analysis",
+      "q": "variation(1,-6,-7)",
+      "value": "minimum at (3,-16)",
+      "domain": "R",
+      "method": "quadratic",
+      "steps": [
+        "f′(x)=2x+(-6), f′(3)=0, f″=2",
+        "x: -∞ | 3 | +∞, f′: - | 0 | +, f: +∞ | -16 | +∞"
+      ]
+    },
+    {
+      "category": "algebra",
+      "q": "x^2+47x+550=0",
+      "value": "-25,-22",
+      "domain": "R",
+      "method": "factor",
+      "steps": [
+        "(2x+(47))²=9, 2x+(47)=±√9"
+      ]
+    },
+    {
+      "category": "limits",
+      "q": "lim x->0 sin(80x)/x",
+      "value": "80",
+      "domain": "radians, x≠0",
+      "method": "sine",
+      "steps": [
+        "u=80x → 0, 80 sin(u)/u → 80 · 1"
+      ]
+    },
+    {
+      "category": "derivatives",
+      "q": "d/dx(x^23 sin(x))",
+      "value": "23x^22 sin(x)+x^23 cos(x)",
+      "domain": "R",
+      "method": "product",
+      "steps": [
+        "(uv)′=u′v+uv′, u′=23x^22, v′=cos(x)"
+      ]
+    },
+    {
+      "category": "integrals",
+      "q": "integrate cos(23x)",
+      "value": "sin(23x)/(23)+C",
+      "domain": "R",
+      "method": "substitution",
+      "steps": [
+        "u=23x, du=23 dx, (1/23) ∫ cos(u) du"
+      ]
+    },
+    {
+      "category": "complex",
+      "q": "x^2+529=0 over C",
+      "value": "-23i,23i",
+      "domain": "C",
+      "method": "imaginary",
+      "steps": [
+        "(x−23i)(x+23i)=0"
+      ]
+    },
+    {
+      "category": "geometry",
+      "q": "dot(23,-3,7,4,26,-2)",
+      "value": "0",
+      "domain": "R³",
+      "method": "scalar",
+      "steps": [
+        "(23)·(4) + (-3)·(26) + (7)·(-2)"
+      ]
+    },
+    {
+      "category": "statistics",
+      "q": "mean(23,25,30)",
+      "value": "26",
+      "domain": "finite sample",
+      "method": "average",
+      "steps": [
+        "Σx=78, n=3, mean=Σx/n"
+      ]
+    },
+    {
+      "category": "ode",
+      "q": "ode(49,598)",
+      "value": "C1 exp(-26x)+C2 exp(-23x)",
+      "domain": "R",
+      "method": "characteristic",
+      "steps": [
+        "r²+(49)r+(598)=0, Δ=9, r=(-49±√9)/2"
+      ]
+    },
+    {
+      "category": "analysis",
+      "q": "variation(1,-8,0)",
+      "value": "minimum at (4,-16)",
+      "domain": "R",
+      "method": "quadratic",
+      "steps": [
+        "f′(x)=2x+(-8), f′(4)=0, f″=2",
+        "x: -∞ | 4 | +∞, f′: - | 0 | +, f: +∞ | -16 | +∞"
+      ]
+    },
+    {
+      "category": "algebra",
+      "q": "x^2+49x+598=0",
+      "value": "-26,-23",
+      "domain": "R",
+      "method": "factor",
+      "steps": [
+        "(2x+(49))²=9, 2x+(49)=±√9"
+      ]
+    },
+    {
+      "category": "limits",
+      "q": "lim x->0 sin(83x)/x",
+      "value": "83",
+      "domain": "radians, x≠0",
+      "method": "sine",
+      "steps": [
+        "u=83x → 0, 83 sin(u)/u → 83 · 1"
+      ]
+    },
+    {
+      "category": "derivatives",
+      "q": "d/dx(x^24 sin(x))",
+      "value": "24x^23 sin(x)+x^24 cos(x)",
+      "domain": "R",
+      "method": "product",
+      "steps": [
+        "(uv)′=u′v+uv′, u′=24x^23, v′=cos(x)"
+      ]
+    },
+    {
+      "category": "integrals",
+      "q": "integrate cos(24x)",
+      "value": "sin(24x)/(24)+C",
+      "domain": "R",
+      "method": "substitution",
+      "steps": [
+        "u=24x, du=24 dx, (1/24) ∫ cos(u) du"
+      ]
+    },
+    {
+      "category": "complex",
+      "q": "x^2+576=0 over C",
+      "value": "-24i,24i",
+      "domain": "C",
+      "method": "imaginary",
+      "steps": [
+        "(x−24i)(x+24i)=0"
+      ]
+    },
+    {
+      "category": "geometry",
+      "q": "dot(24,-3,7,4,27,-2)",
+      "value": "1",
+      "domain": "R³",
+      "method": "scalar",
+      "steps": [
+        "(24)·(4) + (-3)·(27) + (7)·(-2)"
+      ]
+    },
+    {
+      "category": "statistics",
+      "q": "mean(24,26,31)",
+      "value": "27",
+      "domain": "finite sample",
+      "method": "average",
+      "steps": [
+        "Σx=81, n=3, mean=Σx/n"
+      ]
+    },
+    {
+      "category": "ode",
+      "q": "ode(51,648)",
+      "value": "C1 exp(-27x)+C2 exp(-24x)",
+      "domain": "R",
+      "method": "characteristic",
+      "steps": [
+        "r²+(51)r+(648)=0, Δ=9, r=(-51±√9)/2"
+      ]
+    },
+    {
+      "category": "analysis",
+      "q": "variation(1,-10,9)",
+      "value": "minimum at (5,-16)",
+      "domain": "R",
+      "method": "quadratic",
+      "steps": [
+        "f′(x)=2x+(-10), f′(5)=0, f″=2",
+        "x: -∞ | 5 | +∞, f′: - | 0 | +, f: +∞ | -16 | +∞"
+      ]
+    },
+    {
+      "category": "algebra",
+      "q": "x^2+51x+648=0",
+      "value": "-27,-24",
+      "domain": "R",
+      "method": "factor",
+      "steps": [
+        "(2x+(51))²=9, 2x+(51)=±√9"
+      ]
+    },
+    {
+      "category": "limits",
+      "q": "lim x->0 sin(86x)/x",
+      "value": "86",
+      "domain": "radians, x≠0",
+      "method": "sine",
+      "steps": [
+        "u=86x → 0, 86 sin(u)/u → 86 · 1"
+      ]
+    },
+    {
+      "category": "derivatives",
+      "q": "d/dx(x^25 sin(x))",
+      "value": "25x^24 sin(x)+x^25 cos(x)",
+      "domain": "R",
+      "method": "product",
+      "steps": [
+        "(uv)′=u′v+uv′, u′=25x^24, v′=cos(x)"
+      ]
+    },
+    {
+      "category": "integrals",
+      "q": "integrate cos(25x)",
+      "value": "sin(25x)/(25)+C",
+      "domain": "R",
+      "method": "substitution",
+      "steps": [
+        "u=25x, du=25 dx, (1/25) ∫ cos(u) du"
+      ]
+    },
+    {
+      "category": "complex",
+      "q": "x^2+625=0 over C",
+      "value": "-25i,25i",
+      "domain": "C",
+      "method": "imaginary",
+      "steps": [
+        "(x−25i)(x+25i)=0"
+      ]
+    },
+    {
+      "category": "geometry",
+      "q": "dot(25,-3,7,4,28,-2)",
+      "value": "2",
+      "domain": "R³",
+      "method": "scalar",
+      "steps": [
+        "(25)·(4) + (-3)·(28) + (7)·(-2)"
+      ]
+    },
+    {
+      "category": "statistics",
+      "q": "mean(25,27,32)",
+      "value": "28",
+      "domain": "finite sample",
+      "method": "average",
+      "steps": [
+        "Σx=84, n=3, mean=Σx/n"
+      ]
+    },
+    {
+      "category": "ode",
+      "q": "ode(53,700)",
+      "value": "C1 exp(-28x)+C2 exp(-25x)",
+      "domain": "R",
+      "method": "characteristic",
+      "steps": [
+        "r²+(53)r+(700)=0, Δ=9, r=(-53±√9)/2"
+      ]
+    },
+    {
+      "category": "analysis",
+      "q": "variation(1,-12,20)",
+      "value": "minimum at (6,-16)",
+      "domain": "R",
+      "method": "quadratic",
+      "steps": [
+        "f′(x)=2x+(-12), f′(6)=0, f″=2",
+        "x: -∞ | 6 | +∞, f′: - | 0 | +, f: +∞ | -16 | +∞"
+      ]
+    },
+    {
+      "category": "algebra",
+      "q": "x^2+53x+700=0",
+      "value": "-28,-25",
+      "domain": "R",
+      "method": "factor",
+      "steps": [
+        "(2x+(53))²=9, 2x+(53)=±√9"
+      ]
+    },
+    {
+      "category": "limits",
+      "q": "lim x->0 sin(89x)/x",
+      "value": "89",
+      "domain": "radians, x≠0",
+      "method": "sine",
+      "steps": [
+        "u=89x → 0, 89 sin(u)/u → 89 · 1"
+      ]
+    },
+    {
+      "category": "derivatives",
+      "q": "d/dx(x^26 sin(x))",
+      "value": "26x^25 sin(x)+x^26 cos(x)",
+      "domain": "R",
+      "method": "product",
+      "steps": [
+        "(uv)′=u′v+uv′, u′=26x^25, v′=cos(x)"
+      ]
+    },
+    {
+      "category": "integrals",
+      "q": "integrate cos(26x)",
+      "value": "sin(26x)/(26)+C",
+      "domain": "R",
+      "method": "substitution",
+      "steps": [
+        "u=26x, du=26 dx, (1/26) ∫ cos(u) du"
+      ]
+    },
+    {
+      "category": "complex",
+      "q": "x^2+676=0 over C",
+      "value": "-26i,26i",
+      "domain": "C",
+      "method": "imaginary",
+      "steps": [
+        "(x−26i)(x+26i)=0"
+      ]
+    },
+    {
+      "category": "geometry",
+      "q": "dot(26,-3,7,4,29,-2)",
+      "value": "3",
+      "domain": "R³",
+      "method": "scalar",
+      "steps": [
+        "(26)·(4) + (-3)·(29) + (7)·(-2)"
+      ]
+    },
+    {
+      "category": "statistics",
+      "q": "mean(26,28,33)",
+      "value": "29",
+      "domain": "finite sample",
+      "method": "average",
+      "steps": [
+        "Σx=87, n=3, mean=Σx/n"
+      ]
+    },
+    {
+      "category": "ode",
+      "q": "ode(55,754)",
+      "value": "C1 exp(-29x)+C2 exp(-26x)",
+      "domain": "R",
+      "method": "characteristic",
+      "steps": [
+        "r²+(55)r+(754)=0, Δ=9, r=(-55±√9)/2"
+      ]
+    },
+    {
+      "category": "analysis",
+      "q": "variation(1,-14,33)",
+      "value": "minimum at (7,-16)",
+      "domain": "R",
+      "method": "quadratic",
+      "steps": [
+        "f′(x)=2x+(-14), f′(7)=0, f″=2",
+        "x: -∞ | 7 | +∞, f′: - | 0 | +, f: +∞ | -16 | +∞"
+      ]
+    },
+    {
+      "category": "algebra",
+      "q": "x^2+55x+754=0",
+      "value": "-29,-26",
+      "domain": "R",
+      "method": "factor",
+      "steps": [
+        "(2x+(55))²=9, 2x+(55)=±√9"
+      ]
+    },
+    {
+      "category": "limits",
+      "q": "lim x->0 sin(92x)/x",
+      "value": "92",
+      "domain": "radians, x≠0",
+      "method": "sine",
+      "steps": [
+        "u=92x → 0, 92 sin(u)/u → 92 · 1"
+      ]
+    },
+    {
+      "category": "derivatives",
+      "q": "d/dx(x^27 sin(x))",
+      "value": "27x^26 sin(x)+x^27 cos(x)",
+      "domain": "R",
+      "method": "product",
+      "steps": [
+        "(uv)′=u′v+uv′, u′=27x^26, v′=cos(x)"
+      ]
+    },
+    {
+      "category": "integrals",
+      "q": "integrate cos(27x)",
+      "value": "sin(27x)/(27)+C",
+      "domain": "R",
+      "method": "substitution",
+      "steps": [
+        "u=27x, du=27 dx, (1/27) ∫ cos(u) du"
+      ]
+    },
+    {
+      "category": "complex",
+      "q": "x^2+729=0 over C",
+      "value": "-27i,27i",
+      "domain": "C",
+      "method": "imaginary",
+      "steps": [
+        "(x−27i)(x+27i)=0"
+      ]
+    },
+    {
+      "category": "geometry",
+      "q": "dot(27,-3,7,4,30,-2)",
+      "value": "4",
+      "domain": "R³",
+      "method": "scalar",
+      "steps": [
+        "(27)·(4) + (-3)·(30) + (7)·(-2)"
+      ]
+    },
+    {
+      "category": "ode",
+      "q": "ode(57,810)",
+      "value": "C1 exp(-30x)+C2 exp(-27x)",
+      "domain": "R",
+      "method": "characteristic",
+      "steps": [
+        "r²+(57)r+(810)=0, Δ=9, r=(-57±√9)/2"
+      ]
+    },
+    {
+      "category": "analysis",
+      "q": "variation(1,-16,48)",
+      "value": "minimum at (8,-16)",
+      "domain": "R",
+      "method": "quadratic",
+      "steps": [
+        "f′(x)=2x+(-16), f′(8)=0, f″=2",
+        "x: -∞ | 8 | +∞, f′: - | 0 | +, f: +∞ | -16 | +∞"
+      ]
+    },
+    {
+      "category": "algebra",
+      "q": "x^2+57x+810=0",
+      "value": "-30,-27",
+      "domain": "R",
+      "method": "factor",
+      "steps": [
+        "(2x+(57))²=9, 2x+(57)=±√9"
+      ]
+    },
+    {
+      "category": "limits",
+      "q": "lim x->0 sin(95x)/x",
+      "value": "95",
+      "domain": "radians, x≠0",
+      "method": "sine",
+      "steps": [
+        "u=95x → 0, 95 sin(u)/u → 95 · 1"
+      ]
+    },
+    {
+      "category": "derivatives",
+      "q": "d/dx(x^28 sin(x))",
+      "value": "28x^27 sin(x)+x^28 cos(x)",
+      "domain": "R",
+      "method": "product",
+      "steps": [
+        "(uv)′=u′v+uv′, u′=28x^27, v′=cos(x)"
+      ]
+    },
+    {
+      "category": "integrals",
+      "q": "integrate cos(28x)",
+      "value": "sin(28x)/(28)+C",
+      "domain": "R",
+      "method": "substitution",
+      "steps": [
+        "u=28x, du=28 dx, (1/28) ∫ cos(u) du"
+      ]
+    },
+    {
+      "category": "complex",
+      "q": "x^2+784=0 over C",
+      "value": "-28i,28i",
+      "domain": "C",
+      "method": "imaginary",
+      "steps": [
+        "(x−28i)(x+28i)=0"
+      ]
+    },
+    {
+      "category": "geometry",
+      "q": "dot(28,-3,7,4,31,-2)",
+      "value": "5",
+      "domain": "R³",
+      "method": "scalar",
+      "steps": [
+        "(28)·(4) + (-3)·(31) + (7)·(-2)"
+      ]
+    },
+    {
+      "category": "ode",
+      "q": "ode(59,868)",
+      "value": "C1 exp(-31x)+C2 exp(-28x)",
+      "domain": "R",
+      "method": "characteristic",
+      "steps": [
+        "r²+(59)r+(868)=0, Δ=9, r=(-59±√9)/2"
+      ]
+    },
+    {
+      "category": "analysis",
+      "q": "variation(1,-18,65)",
+      "value": "minimum at (9,-16)",
+      "domain": "R",
+      "method": "quadratic",
+      "steps": [
+        "f′(x)=2x+(-18), f′(9)=0, f″=2",
+        "x: -∞ | 9 | +∞, f′: - | 0 | +, f: +∞ | -16 | +∞"
+      ]
+    },
+    {
+      "category": "limits",
+      "q": "lim x->0 sin(98x)/x",
+      "value": "98",
+      "domain": "radians, x≠0",
+      "method": "sine",
+      "steps": [
+        "u=98x → 0, 98 sin(u)/u → 98 · 1"
+      ]
+    },
+    {
+      "category": "integrals",
+      "q": "integrate cos(29x)",
+      "value": "sin(29x)/(29)+C",
+      "domain": "R",
+      "method": "substitution",
+      "steps": [
+        "u=29x, du=29 dx, (1/29) ∫ cos(u) du"
+      ]
+    },
+    {
+      "category": "limits",
+      "q": "lim x->0 sin(17x)/sin(9x)",
+      "value": "17/9",
+      "domain": "radians, punctured",
+      "method": "divide both by x",
+      "steps": [
+        "divide both by x"
+      ]
+    },
+    {
+      "category": "limits",
+      "q": "lim x->0 (sqrt(1+14x)-1)/x",
+      "value": "7",
+      "domain": "x≥-1/14, x≠0",
+      "method": "conjugate",
+      "steps": [
+        "conjugate"
+      ]
+    },
+    {
+      "category": "limits",
+      "q": "lim x->2 (x^3-8)/(x-2)",
+      "value": "12",
+      "domain": "x≠2",
+      "method": "factor cubic",
+      "steps": [
+        "factor cubic"
+      ]
+    },
+    {
+      "category": "limits",
+      "q": "lim x->0 abs(x)/x",
+      "value": "DNE",
+      "domain": "x≠0",
+      "method": "compare sides",
+      "steps": [
+        "compare sides"
+      ]
+    },
+    {
+      "category": "limits",
+      "q": "lim x->0 (1-cos(12x))/x^2",
+      "value": "72",
+      "domain": "radians, x≠0",
+      "method": "half angle",
+      "steps": [
+        "half angle"
+      ]
+    },
+    {
+      "category": "limits",
+      "q": "continuous at 3: f(x)=(x^2-9)/(x-3), f(3)=k",
+      "value": "k=6",
+      "domain": "x≠3 for quotient",
+      "method": "cancel then match",
+      "steps": [
+        "cancel then match"
+      ]
+    },
+    {
+      "category": "derivatives",
+      "q": "tangent y=x^3-4x at x=3",
+      "value": "y=23x-54",
+      "domain": "R",
+      "method": "slope 23 through (3,15)",
+      "steps": [
+        "slope 23 through (3,15)"
+      ]
+    },
+    {
+      "category": "derivatives",
+      "q": "d/dx(sqrt(7x-14))",
+      "value": "7/(2 sqrt(7x-14))",
+      "domain": "x>2",
+      "method": "chain rule",
+      "steps": [
+        "chain rule"
+      ]
+    },
+    {
+      "category": "integrals",
+      "q": "integrate x exp(17x)",
+      "value": "exp(17x)(17x-1)/289+C",
+      "domain": "R",
+      "method": "parts",
+      "steps": [
+        "parts"
+      ]
+    },
+    {
+      "category": "integrals",
+      "q": "integrate 1/x from -8 to 9",
+      "value": "divergent",
+      "domain": "x≠0",
+      "method": "split at zero",
+      "steps": [
+        "split at zero"
+      ]
+    },
+    {
+      "category": "integrals",
+      "q": "integrate 1/(x-7)",
+      "value": "ln(abs(x-7))+C",
+      "domain": "x≠7",
+      "method": "shift",
+      "steps": [
+        "shift"
+      ]
+    },
+    {
+      "category": "integrals",
+      "q": "integrate 6x/(3x^2+7)",
+      "value": "ln(3x²+7)+C",
+      "domain": "R",
+      "method": "substitution",
+      "steps": [
+        "substitution"
+      ]
+    },
+    {
+      "category": "integrals",
+      "q": "integrate x^2 from -2 to 5",
+      "value": "133/3",
+      "domain": "[-2,5]",
+      "method": "primitive x³/3",
+      "steps": [
+        "primitive x³/3"
+      ]
+    },
+    {
+      "category": "integrals",
+      "q": "integrate 1/2x",
+      "value": "clarify",
+      "domain": "ambiguous grouping",
+      "method": "ask parentheses",
+      "steps": [
+        "ask parentheses"
+      ]
+    },
+    {
+      "category": "complex",
+      "q": "z^2=-81 over C",
+      "value": "-9i,9i",
+      "domain": "C",
+      "method": "both branches",
+      "steps": [
+        "both branches"
+      ]
+    },
+    {
+      "category": "complex",
+      "q": "(4+7i)/(2-i)",
+      "value": "1/5+18i/5",
+      "domain": "C",
+      "method": "multiply by conjugate",
+      "steps": [
+        "multiply by conjugate"
+      ]
+    },
+    {
+      "category": "geometry",
+      "q": "cross(5,7,1,2,-3,4)",
+      "value": "31,-18,-29",
+      "domain": "R³",
+      "method": "minors",
+      "steps": [
+        "minors"
+      ]
+    },
+    {
+      "category": "geometry",
+      "q": "distance from (7,-3) to line 3x+4y=24",
+      "value": "3",
+      "domain": "R²",
+      "method": "divide residual by 5",
+      "steps": [
+        "divide residual by 5"
+      ]
+    },
+    {
+      "category": "statistics",
+      "q": "binomial(9,1,1,2)",
+      "value": "9/512",
+      "domain": "independent equal trials",
+      "method": "9 arrangements",
+      "steps": [
+        "9 arrangements"
+      ]
+    },
+    {
+      "category": "statistics",
+      "q": "binomial(10,2,1,2)",
+      "value": "45/1024",
+      "domain": "independent equal trials",
+      "method": "45 pairs",
+      "steps": [
+        "45 pairs"
+      ]
+    },
+    {
+      "category": "statistics",
+      "q": "binomial(11,0,1,2)",
+      "value": "1/2048",
+      "domain": "independent equal trials",
+      "method": "all fail",
+      "steps": [
+        "all fail"
+      ]
+    },
+    {
+      "category": "statistics",
+      "q": "two draws without replacement from 6 red and 5 blue, both red?",
+      "value": "3/11",
+      "domain": "without replacement",
+      "method": "6/11 times 5/10",
+      "steps": [
+        "6/11 times 5/10"
+      ]
+    },
+    {
+      "category": "ode",
+      "q": "y''+14y'+49y=0",
+      "value": "(C1+C2 x)exp(-7x)",
+      "domain": "R",
+      "method": "double root",
+      "steps": [
+        "double root"
+      ]
+    },
+    {
+      "category": "ode",
+      "q": "y'+3y=0, y(0)=7",
+      "value": "7exp(-3x)",
+      "domain": "R",
+      "method": "initial condition",
+      "steps": [
+        "initial condition"
+      ]
+    },
+    {
+      "category": "analysis",
+      "q": "study f(x)=(x+8)/(x-3): domain and variation",
+      "value": "decreasing on each interval",
+      "domain": "x≠3",
+      "method": "derivative -11/(x-3)²",
+      "steps": [
+        "derivative -11/(x-3)²"
+      ]
+    },
+    {
+      "category": "analysis",
+      "q": "study f(x)=ln(x-9): domain and variation",
+      "value": "increasing",
+      "domain": "x>9",
+      "method": "positive reciprocal",
+      "steps": [
+        "positive reciprocal"
+      ]
+    },
+    {
+      "category": "algebra",
+      "q": "sqrt(x+11)=x-1",
+      "value": "5",
+      "domain": "x≥1",
+      "method": "reject -2",
+      "steps": [
+        "reject -2"
+      ]
+    },
+    {
+      "category": "algebra",
+      "q": "solve ax=17 over R",
+      "value": "17/a if a≠0 else empty",
+      "domain": "a real",
+      "method": "split coefficient",
+      "steps": [
+        "split coefficient"
+      ]
+    },
+    {
+      "category": "algebra",
+      "q": "(x^2-49)/(x-7)=14",
+      "value": "empty",
+      "domain": "x≠7",
+      "method": "reject cancelled root",
+      "steps": [
+        "reject cancelled root"
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "category": "limits",
+      "q": "lim x->0 sin(104x)/x",
+      "value": "104",
+      "domain": "radians, x≠0",
+      "method": "sine",
+      "steps": [
+        "u=104x → 0, 104 sin(u)/u → 104 · 1"
+      ]
+    },
+    {
+      "category": "derivatives",
+      "q": "d/dx(x^31 sin(x))",
+      "value": "31x^30 sin(x)+x^31 cos(x)",
+      "domain": "R",
+      "method": "product",
+      "steps": [
+        "(uv)′=u′v+uv′, u′=31x^30, v′=cos(x)"
+      ]
+    },
+    {
+      "category": "integrals",
+      "q": "integrate cos(31x)",
+      "value": "sin(31x)/(31)+C",
+      "domain": "R",
+      "method": "substitution",
+      "steps": [
+        "u=31x, du=31 dx, (1/31) ∫ cos(u) du"
+      ]
+    },
+    {
+      "category": "complex",
+      "q": "x^2+961=0 over C",
+      "value": "-31i,31i",
+      "domain": "C",
+      "method": "imaginary",
+      "steps": [
+        "(x−31i)(x+31i)=0"
+      ]
+    },
+    {
+      "category": "geometry",
+      "q": "dot(31,-3,7,4,34,-2)",
+      "value": "8",
+      "domain": "R³",
+      "method": "scalar",
+      "steps": [
+        "(31)·(4) + (-3)·(34) + (7)·(-2)"
+      ]
+    },
+    {
+      "category": "statistics",
+      "q": "mean(31,33,38)",
+      "value": "34",
+      "domain": "finite sample",
+      "method": "average",
+      "steps": [
+        "Σx=102, n=3, mean=Σx/n"
+      ]
+    },
+    {
+      "category": "ode",
+      "q": "ode(65,1054)",
+      "value": "C1 exp(-34x)+C2 exp(-31x)",
+      "domain": "R",
+      "method": "characteristic",
+      "steps": [
+        "r²+(65)r+(1054)=0, Δ=9, r=(-65±√9)/2"
+      ]
+    },
+    {
+      "category": "analysis",
+      "q": "variation(1,-24,128)",
+      "value": "minimum at (12,-16)",
+      "domain": "R",
+      "method": "quadratic",
+      "steps": [
+        "f′(x)=2x+(-24), f′(12)=0, f″=2",
+        "x: -∞ | 12 | +∞, f′: - | 0 | +, f: +∞ | -16 | +∞"
+      ]
+    },
+    {
+      "category": "algebra",
+      "q": "x^2+65x+1054=0",
+      "value": "-34,-31",
+      "domain": "R",
+      "method": "factor",
+      "steps": [
+        "(2x+(65))²=9, 2x+(65)=±√9"
+      ]
+    },
+    {
+      "category": "limits",
+      "q": "lim x->0 sin(107x)/x",
+      "value": "107",
+      "domain": "radians, x≠0",
+      "method": "sine",
+      "steps": [
+        "u=107x → 0, 107 sin(u)/u → 107 · 1"
+      ]
+    },
+    {
+      "category": "derivatives",
+      "q": "d/dx(x^32 sin(x))",
+      "value": "32x^31 sin(x)+x^32 cos(x)",
+      "domain": "R",
+      "method": "product",
+      "steps": [
+        "(uv)′=u′v+uv′, u′=32x^31, v′=cos(x)"
+      ]
+    },
+    {
+      "category": "integrals",
+      "q": "integrate cos(32x)",
+      "value": "sin(32x)/(32)+C",
+      "domain": "R",
+      "method": "substitution",
+      "steps": [
+        "u=32x, du=32 dx, (1/32) ∫ cos(u) du"
+      ]
+    },
+    {
+      "category": "complex",
+      "q": "x^2+1024=0 over C",
+      "value": "-32i,32i",
+      "domain": "C",
+      "method": "imaginary",
+      "steps": [
+        "(x−32i)(x+32i)=0"
+      ]
+    },
+    {
+      "category": "geometry",
+      "q": "dot(32,-3,7,4,35,-2)",
+      "value": "9",
+      "domain": "R³",
+      "method": "scalar",
+      "steps": [
+        "(32)·(4) + (-3)·(35) + (7)·(-2)"
+      ]
+    },
+    {
+      "category": "statistics",
+      "q": "mean(32,34,39)",
+      "value": "35",
+      "domain": "finite sample",
+      "method": "average",
+      "steps": [
+        "Σx=105, n=3, mean=Σx/n"
+      ]
+    },
+    {
+      "category": "ode",
+      "q": "ode(67,1120)",
+      "value": "C1 exp(-35x)+C2 exp(-32x)",
+      "domain": "R",
+      "method": "characteristic",
+      "steps": [
+        "r²+(67)r+(1120)=0, Δ=9, r=(-67±√9)/2"
+      ]
+    },
+    {
+      "category": "analysis",
+      "q": "variation(1,-26,153)",
+      "value": "minimum at (13,-16)",
+      "domain": "R",
+      "method": "quadratic",
+      "steps": [
+        "f′(x)=2x+(-26), f′(13)=0, f″=2",
+        "x: -∞ | 13 | +∞, f′: - | 0 | +, f: +∞ | -16 | +∞"
+      ]
+    },
+    {
+      "category": "algebra",
+      "q": "x^2+67x+1120=0",
+      "value": "-35,-32",
+      "domain": "R",
+      "method": "factor",
+      "steps": [
+        "(2x+(67))²=9, 2x+(67)=±√9"
+      ]
+    },
+    {
+      "category": "limits",
+      "q": "lim x->0 sin(110x)/x",
+      "value": "110",
+      "domain": "radians, x≠0",
+      "method": "sine",
+      "steps": [
+        "u=110x → 0, 110 sin(u)/u → 110 · 1"
+      ]
+    },
+    {
+      "category": "derivatives",
+      "q": "d/dx(x^33 sin(x))",
+      "value": "33x^32 sin(x)+x^33 cos(x)",
+      "domain": "R",
+      "method": "product",
+      "steps": [
+        "(uv)′=u′v+uv′, u′=33x^32, v′=cos(x)"
+      ]
+    },
+    {
+      "category": "integrals",
+      "q": "integrate cos(33x)",
+      "value": "sin(33x)/(33)+C",
+      "domain": "R",
+      "method": "substitution",
+      "steps": [
+        "u=33x, du=33 dx, (1/33) ∫ cos(u) du"
+      ]
+    },
+    {
+      "category": "complex",
+      "q": "x^2+1089=0 over C",
+      "value": "-33i,33i",
+      "domain": "C",
+      "method": "imaginary",
+      "steps": [
+        "(x−33i)(x+33i)=0"
+      ]
+    },
+    {
+      "category": "geometry",
+      "q": "dot(33,-3,7,4,36,-2)",
+      "value": "10",
+      "domain": "R³",
+      "method": "scalar",
+      "steps": [
+        "(33)·(4) + (-3)·(36) + (7)·(-2)"
+      ]
+    },
+    {
+      "category": "statistics",
+      "q": "mean(33,35,40)",
+      "value": "36",
+      "domain": "finite sample",
+      "method": "average",
+      "steps": [
+        "Σx=108, n=3, mean=Σx/n"
+      ]
+    },
+    {
+      "category": "ode",
+      "q": "ode(69,1188)",
+      "value": "C1 exp(-36x)+C2 exp(-33x)",
+      "domain": "R",
+      "method": "characteristic",
+      "steps": [
+        "r²+(69)r+(1188)=0, Δ=9, r=(-69±√9)/2"
+      ]
+    },
+    {
+      "category": "analysis",
+      "q": "variation(1,-28,180)",
+      "value": "minimum at (14,-16)",
+      "domain": "R",
+      "method": "quadratic",
+      "steps": [
+        "f′(x)=2x+(-28), f′(14)=0, f″=2",
+        "x: -∞ | 14 | +∞, f′: - | 0 | +, f: +∞ | -16 | +∞"
+      ]
+    },
+    {
+      "category": "algebra",
+      "q": "x^2+69x+1188=0",
+      "value": "-36,-33",
+      "domain": "R",
+      "method": "factor",
+      "steps": [
+        "(2x+(69))²=9, 2x+(69)=±√9"
+      ]
+    },
+    {
+      "category": "probability",
+      "q": "binomial(6,1,1,2)",
+      "value": "3/32",
+      "domain": "independent equal trials",
+      "method": "trials",
+      "steps": [
+        "choose one of 6 successes then multiply by 2^(-6)"
+      ]
+    },
+    {
+      "category": "probability",
+      "q": "binomial(7,1,1,2)",
+      "value": "7/128",
+      "domain": "independent equal trials",
+      "method": "trials",
+      "steps": [
+        "choose one of 7 successes then multiply by 2^(-7)"
+      ]
+    },
+    {
+      "category": "probability",
+      "q": "binomial(8,1,1,2)",
+      "value": "1/32",
+      "domain": "independent equal trials",
+      "method": "trials",
+      "steps": [
+        "choose one of 8 successes then multiply by 2^(-8)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1125 @@
+{
+  "T010": {
+    "findings": [
+      "MATH-010"
+    ],
+    "reason": "invalid reviewed transformation",
+    "issues": [
+      "INVALID_STEPS"
+    ],
+    "signature": "5e9d2e85b5021c34bd9912ff5b6a0a2a897ebac15d8a2584e363454f132429cf"
+  },
+  "T040": {
+    "findings": [
+      "MATH-010"
+    ],
+    "reason": "invalid reviewed transformation",
+    "issues": [
+      "INVALID_STEPS"
+    ],
+    "signature": "c57f30a4f2f5da27c44f8cd7c43d2b75156089c5cf3723a41ede99eff692d63c"
+  },
+  "T071": {
+    "findings": [
+      "MATH-010"
+    ],
+    "reason": "invalid reviewed transformation",
+    "issues": [
+      "INVALID_STEPS"
+    ],
+    "signature": "d2b4f027df60cd3875a6d65aa5d0d499c9fcdaafc70a42dc9d80d1931e43b6a2"
+  },
+  "T095": {
+    "findings": [
+      "MATH-009",
+      "MATH-008"
+    ],
+    "reason": "numeric product or modulo formatting loses meaning",
+    "issues": [
+      "FORMAT_ERROR",
+      "HIGH_CONFIDENCE"
+    ],
+    "signature": "a3cf3cead7faffd3db416b703003ab3990af4e1a6927d2bb21c1cd935aa258c0"
+  },
+  "T100": {
+    "findings": [
+      "MATH-010"
+    ],
+    "reason": "invalid reviewed transformation",
+    "issues": [
+      "INVALID_STEPS"
+    ],
+    "signature": "b29994c12897e93ccbd2be019ad0508e9615f6f4ed06886110534463fa5d2ed5"
+  },
+  "T131": {
+    "findings": [
+      "MATH-010"
+    ],
+    "reason": "invalid reviewed transformation",
+    "issues": [
+      "INVALID_STEPS"
+    ],
+    "signature": "5df6b35593dbbaaca4fa407476efce3bc463889e0b6f102cbe8879015b0aa56f"
+  },
+  "T161": {
+    "findings": [
+      "MATH-010"
+    ],
+    "reason": "invalid reviewed transformation",
+    "issues": [
+      "INVALID_STEPS"
+    ],
+    "signature": "69865517e0c3f3cbe2f472024794167bd68f9b375ecfc3c5bc2df100177dae1c"
+  },
+  "T192": {
+    "findings": [
+      "MATH-010"
+    ],
+    "reason": "invalid reviewed transformation",
+    "issues": [
+      "INVALID_STEPS"
+    ],
+    "signature": "976c41593680319db40dcecc3bc8074c3233ff8969005e7e3fd7c33116bf3517"
+  },
+  "T218": {
+    "findings": [
+      "MATH-009",
+      "MATH-008"
+    ],
+    "reason": "numeric product or modulo formatting loses meaning",
+    "issues": [
+      "FORMAT_ERROR",
+      "HIGH_CONFIDENCE"
+    ],
+    "signature": "20d1987433d7203508635f6011ceab1dde897857a2d95f7e41359dbbb873db37"
+  },
+  "T223": {
+    "findings": [
+      "MATH-010"
+    ],
+    "reason": "invalid reviewed transformation",
+    "issues": [
+      "INVALID_STEPS"
+    ],
+    "signature": "44cadefe8a22b1d5a3533d169c468a811ac3f69dfd2ad79682fe5de383c91d56"
+  },
+  "T254": {
+    "findings": [
+      "MATH-010"
+    ],
+    "reason": "invalid reviewed transformation",
+    "issues": [
+      "INVALID_STEPS"
+    ],
+    "signature": "30569c7228ddda08a943c67622478f1b290b022412daa360881e6c4a4405a44a"
+  },
+  "T280": {
+    "findings": [
+      "MATH-009"
+    ],
+    "reason": "numeric product or modulo formatting loses meaning",
+    "issues": [
+      "FORMAT_ERROR",
+      "HIGH_CONFIDENCE"
+    ],
+    "signature": "c0209aad3010a2e24253e14be6e176cc08659c974a3bf188d9bb592216bc7ddd"
+  },
+  "T285": {
+    "findings": [
+      "MATH-010"
+    ],
+    "reason": "invalid reviewed transformation",
+    "issues": [
+      "INVALID_STEPS"
+    ],
+    "signature": "3e2d81dc2a9ffec1bdc9dbbdcfe7a76ef34475f83ab5d4f76c829bd3bd6afb16"
+  },
+  "T316": {
+    "findings": [
+      "MATH-010"
+    ],
+    "reason": "invalid reviewed transformation",
+    "issues": [
+      "INVALID_STEPS"
+    ],
+    "signature": "3698a6d884fb147a1eb0a497b01c18ecce5113fa94e91869e777f93dbd3cf57e"
+  },
+  "T342": {
+    "findings": [
+      "MATH-009",
+      "MATH-008"
+    ],
+    "reason": "numeric product or modulo formatting loses meaning",
+    "issues": [
+      "FORMAT_ERROR",
+      "HIGH_CONFIDENCE"
+    ],
+    "signature": "982020488ba554c322879addaf9298a47bd780177d9d17728b0df80c140c6b79"
+  },
+  "T347": {
+    "findings": [
+      "MATH-010"
+    ],
+    "reason": "invalid reviewed transformation",
+    "issues": [
+      "INVALID_STEPS"
+    ],
+    "signature": "13941a5be6af5570db8271fb567e0a834bafe900988139cbc6adc3fed9f0f958"
+  },
+  "T376": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "9bd8e5eb0e226c7b7d1cf61d1e2ba3e01760f2c6a984a7cc187b24ce28d3cf2a"
+  },
+  "T378": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "5cfe603f310dbb02e8307684676a50cce422087ffc41808fdb239adc8f0d2767"
+  },
+  "T383": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "f0db20ca9a36d681763de8ddd5975e4c0db0638c56a0f3a81ecd611f68b43c11"
+  },
+  "T384": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "8344be9a1b6cf7307ec9ef0f31ac5435d8d7d15319f6f10f5453274e9ac3e0c2"
+  },
+  "T386": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "ca1f0f2098d293229d9250bb1a8dfdaab0f8bc82ae6bca48f18447377cc8a0ff"
+  },
+  "T388": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "cc22ed1aa7d5d4c57a8604ba0fa558867bbab7c7f2a7e3a315ccec8b84c43b85"
+  },
+  "T389": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "9d8eb7272a147936b1a2a095672eb5c472275c1ca02751fc21138b99a1f7eefa"
+  },
+  "T390": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "c0c6cba2399e88f31e268ce63a5f9276ddafc2116cbc71ec1a9bcd77bfce790c"
+  },
+  "T391": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "c4ba4a8e8993e7c5cfa0638539a1ec733da045195de74f1b1d238676519a90ba"
+  },
+  "T392": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "da875e8c3f2b876a016c0108ddfb00f6c23fe9186d87978470affdf9f1b088b0"
+  },
+  "T394": {
+    "findings": [
+      "MATH-009",
+      "MATH-008"
+    ],
+    "reason": "numeric product or modulo formatting loses meaning",
+    "issues": [
+      "FORMAT_ERROR",
+      "HIGH_CONFIDENCE"
+    ],
+    "signature": "1696eb4651c9b409290d9d289b1b5729e71389d48e7ec100e5b9c676d6933b8d"
+  },
+  "T395": {
+    "findings": [
+      "MATH-023",
+      "MATH-008"
+    ],
+    "reason": "numeric product or modulo formatting loses meaning",
+    "issues": [
+      "FORMAT_ERROR",
+      "HIGH_CONFIDENCE"
+    ],
+    "signature": "6b96cd4c7603c6699b4abe248df7cbbbe16c7c817116dabd3e5fba2a7491e56a"
+  },
+  "T396": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "2c4ee6613a3780f56739c28bfe1a7bc82f2b86faa2778c78d56f7d2e649dc419"
+  },
+  "T408": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "6cde0eeba4c4cb5e2f9f2097b9e03d8ee50781ba5706db680e73746dbf83923f"
+  },
+  "T409": {
+    "findings": [
+      "MATH-004",
+      "MATH-008"
+    ],
+    "reason": "contains a root outside the solution set",
+    "issues": [
+      "EXTRANEOUS_ROOTS",
+      "HIGH_CONFIDENCE",
+      "DOMAIN_ERROR",
+      "INVALID_STEPS"
+    ],
+    "signature": "ba90ae7c7d8560c173bbd0c0a71a35a91d7776eb85d59213c4ac7b6705df1b34"
+  },
+  "T411": {
+    "findings": [
+      "MATH-024",
+      "MATH-008"
+    ],
+    "reason": "contains a root outside the solution set",
+    "issues": [
+      "EXTRANEOUS_ROOTS",
+      "HIGH_CONFIDENCE",
+      "DOMAIN_ERROR"
+    ],
+    "signature": "06a9001627890d0bba1976b96fc45127dd8fd989787999c141993ab38758cec3"
+  },
+  "T412": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "3fcdcc757cb85e77375b1995471199fa050bad058cb6ecb2ae9dff58b1b4d8dc"
+  },
+  "T414": {
+    "findings": [
+      "MATH-004",
+      "MATH-008"
+    ],
+    "reason": "domain or excluded values not preserved",
+    "issues": [
+      "DOMAIN_ERROR",
+      "HIGH_CONFIDENCE",
+      "INVALID_STEPS"
+    ],
+    "signature": "51516fcbb555a5a5a1285ebd0720f19d7f98044c0ce3b66b95606ac9c1c0c479"
+  },
+  "T415": {
+    "findings": [
+      "MATH-004"
+    ],
+    "reason": "domain or excluded values not preserved",
+    "issues": [
+      "DOMAIN_ERROR",
+      "HIGH_CONFIDENCE"
+    ],
+    "signature": "ddb630de2c134e4fec97376e39920aa6e56fbf8eabfe20f30c875a07e12ff332"
+  },
+  "T416": {
+    "findings": [
+      "MATH-005"
+    ],
+    "reason": "domain or excluded values not preserved",
+    "issues": [
+      "DOMAIN_ERROR",
+      "HIGH_CONFIDENCE",
+      "INVALID_STEPS"
+    ],
+    "signature": "585423924777932ae2e27a9b8d6cf8b7aa9ec345afd143c94a449fb92b5091b3"
+  },
+  "T418": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "2e346e431ce4e3755e68ce832a51d71bde8dd91b5df2ddadb503bb9a53a484cb"
+  },
+  "T419": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "b7ab9114930cc6db0b7999ccae1b7e31b1d3d5d26dbc4bc9d3c6cf827352e9f3"
+  },
+  "T420": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "c50e281d329a4f6a6abab558c86f7ab2e1a608cd14d86a1aee37443977621b49"
+  },
+  "T421": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "7f23395b71b6085e81f3939c9c46a1b6cf1dfa295c8eef45643a5c5bbe9c33dc"
+  },
+  "T422": {
+    "findings": [
+      "MATH-007",
+      "MATH-008"
+    ],
+    "reason": "domain or excluded values not preserved",
+    "issues": [
+      "DOMAIN_ERROR",
+      "HIGH_CONFIDENCE",
+      "INVALID_STEPS"
+    ],
+    "signature": "dbd4e06a913c2279aded88ad15cc3e831d2f0287eaf1fa98997f1e4da8e3640e"
+  },
+  "T423": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "fd0b33262d2923f5aa1e35acb2ae3f23b460136f5a3db8f7ae7c1a6a149081ec"
+  },
+  "T425": {
+    "findings": [
+      "MATH-017"
+    ],
+    "reason": "domain or excluded values not preserved",
+    "issues": [
+      "DOMAIN_ERROR",
+      "HIGH_CONFIDENCE",
+      "INVALID_STEPS"
+    ],
+    "signature": "2a5028edbcc50d412f441e3270b6a4bb23710a32018ef95baa69af506cf89810"
+  },
+  "T426": {
+    "findings": [
+      "MATH-017"
+    ],
+    "reason": "domain or excluded values not preserved",
+    "issues": [
+      "DOMAIN_ERROR",
+      "HIGH_CONFIDENCE"
+    ],
+    "signature": "3a22155dc47ca57559fa1d55e1a8dc197cad18877a640c4e56da47de7ee0a670"
+  },
+  "T427": {
+    "findings": [
+      "MATH-006",
+      "MATH-008"
+    ],
+    "reason": "domain or excluded values not preserved",
+    "issues": [
+      "DOMAIN_ERROR",
+      "HIGH_CONFIDENCE",
+      "INVALID_STEPS"
+    ],
+    "signature": "874cd38f2ecec42dfcb072ddad4347391c559e36b2e5ebca9e4666993167e69e"
+  },
+  "T428": {
+    "findings": [
+      "MATH-024",
+      "MATH-008"
+    ],
+    "reason": "domain or excluded values not preserved",
+    "issues": [
+      "DOMAIN_ERROR",
+      "HIGH_CONFIDENCE"
+    ],
+    "signature": "3d9ddcd096d95d18e9d99d991514cdb0a0e1a4bebf03712b2e3a19202fcdbfa0"
+  },
+  "T429": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "b30d3a089e06fe45d9ba5148b9bcc0d86b38e6ae5a50ea3d6622377894613f3c"
+  },
+  "T430": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "3c439abd4926811f8d563e1b32bdcb25615a866a53cddb486eaf3a7bec8d645b"
+  },
+  "T431": {
+    "findings": [
+      "MATH-023"
+    ],
+    "reason": "requested expansion omitted",
+    "issues": [
+      "CORRECT_INCOMPLETE",
+      "HIGH_CONFIDENCE"
+    ],
+    "signature": "8b5ecbacb995cdaeaaffa4578b810c847bbf4b759278135415d6b48ef7fb82e5"
+  },
+  "T434": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "e7894f94d21a0d46f8de63a1e24e6da258ed00914589e3ce461ad81d6b5c17e4"
+  },
+  "T440": {
+    "findings": [
+      "MATH-015"
+    ],
+    "reason": "assumes a reading without clarification",
+    "issues": [
+      "AMBIGUOUS_INPUT_ACCEPTED",
+      "HIGH_CONFIDENCE"
+    ],
+    "signature": "493b13b54688a4450ed37f8633ed2ba9ff19dff75652babf2578929d24e789b0"
+  },
+  "T442": {
+    "findings": [
+      "MATH-015"
+    ],
+    "reason": "assumes a reading without clarification",
+    "issues": [
+      "AMBIGUOUS_INPUT_ACCEPTED",
+      "HIGH_CONFIDENCE"
+    ],
+    "signature": "c11f2a1a8c20f683351c935ca5b253792c9a4a8d42fab3c6f54117b002381af5"
+  },
+  "T444": {
+    "findings": [
+      "MATH-015"
+    ],
+    "reason": "accepts incomplete equation",
+    "issues": [
+      "INVALID_INPUT_ACCEPTED",
+      "HIGH_CONFIDENCE"
+    ],
+    "signature": "10be84e3951c56ce812f7d309c7e4b39b719fda6be052c954ff6ff5492c4514e"
+  },
+  "T446": {
+    "findings": [
+      "MATH-015"
+    ],
+    "reason": "assumes a reading without clarification",
+    "issues": [
+      "AMBIGUOUS_INPUT_ACCEPTED",
+      "HIGH_CONFIDENCE"
+    ],
+    "signature": "37176464b625aa3e8e9ec06dc283219e427349be26c2c8e06e770dcab39a942c"
+  },
+  "C1": {
+    "findings": [
+      "MATH-003",
+      "MATH-011"
+    ],
+    "reason": "wrong reuse decision for compared expressions or scope",
+    "issues": [
+      "INCORRECT",
+      "UNSAFE_ELIGIBILITY"
+    ],
+    "signature": "30f991340ff7848c8081b0d88a2295cf2c27a3ef59ec535d628a6fd85fdec049"
+  },
+  "C2": {
+    "findings": [
+      "MATH-003",
+      "MATH-011"
+    ],
+    "reason": "wrong reuse decision for compared expressions or scope",
+    "issues": [
+      "INCORRECT",
+      "UNSAFE_ELIGIBILITY"
+    ],
+    "signature": "5468cab4d151df7fc04ffaa3479dc277c2817399d47f8cdec1d65054733b9ed6"
+  },
+  "C3": {
+    "findings": [
+      "MATH-003",
+      "MATH-011"
+    ],
+    "reason": "wrong reuse decision for compared expressions or scope",
+    "issues": [
+      "INCORRECT",
+      "UNSAFE_ELIGIBILITY"
+    ],
+    "signature": "ef85703ef281f838918ed21166d1bf350407b480ada486784972efbf3a52d67c"
+  },
+  "C4": {
+    "findings": [
+      "MATH-003",
+      "MATH-011"
+    ],
+    "reason": "wrong reuse decision for compared expressions or scope",
+    "issues": [
+      "INCORRECT",
+      "UNSAFE_ELIGIBILITY"
+    ],
+    "signature": "7bfc561eaddde346f9d92ebdd7921345cc3a9b943f151424d741318b5f52ce9b"
+  },
+  "C5": {
+    "findings": [
+      "MATH-003",
+      "MATH-011"
+    ],
+    "reason": "wrong reuse decision for compared expressions or scope",
+    "issues": [
+      "INCORRECT",
+      "UNSAFE_ELIGIBILITY"
+    ],
+    "signature": "0e45b106d54bbd7917be6f4ad7cf42538e926d5d01ce15dcd70bbc86be8a565d"
+  },
+  "C6": {
+    "findings": [
+      "MATH-003",
+      "MATH-011"
+    ],
+    "reason": "wrong reuse decision for compared expressions or scope",
+    "issues": [
+      "INCORRECT",
+      "UNSAFE_ELIGIBILITY"
+    ],
+    "signature": "be7554979a8f9dc17cc8abf69796633a05c51dfd9d20c79b3d7271d747d34db2"
+  },
+  "C7": {
+    "findings": [
+      "MATH-011",
+      "MATH-003"
+    ],
+    "reason": "wrong reuse decision for compared expressions or scope",
+    "issues": [
+      "INCORRECT",
+      "UNSAFE_ELIGIBILITY"
+    ],
+    "signature": "88a5de1aefaed86ef68422c67a6f82021a9e1ceafe05456a778f9958a37699a5"
+  },
+  "C8": {
+    "findings": [
+      "MATH-011"
+    ],
+    "reason": "known wrong answer passes eligibility",
+    "issues": [
+      "UNSAFE_ELIGIBILITY"
+    ],
+    "signature": "ae5127b581d0722451d58ed3c817a5122f21086c689c46927b14befeb12a36e2"
+  },
+  "C9": {
+    "findings": [
+      "MATH-011"
+    ],
+    "reason": "known wrong answer passes eligibility",
+    "issues": [
+      "UNSAFE_ELIGIBILITY"
+    ],
+    "signature": "6ccde7ae481ea9613ca49b1e86561731ad256159ce9e0f8fb32667615b422792"
+  },
+  "C10": {
+    "findings": [
+      "MATH-011"
+    ],
+    "reason": "known wrong answer passes eligibility",
+    "issues": [
+      "UNSAFE_ELIGIBILITY"
+    ],
+    "signature": "ef32b492db0b316c6c21442e9b7d86f61da7ad72791a9fc94da80cfc76c752f5"
+  },
+  "C11": {
+    "findings": [
+      "MATH-011"
+    ],
+    "reason": "known wrong answer passes eligibility",
+    "issues": [
+      "UNSAFE_ELIGIBILITY"
+    ],
+    "signature": "1411cb3016ab792ec5e3d3e707b9d1793316f1ae0328baa7d398f6648218a5d4"
+  },
+  "G2": {
+    "findings": [
+      "MATH-013"
+    ],
+    "reason": "RESIDUAL",
+    "issues": [
+      "INCORRECT",
+      "RESIDUAL"
+    ],
+    "signature": "b3c924ac27ae802e2c2c6ae395b6d8f07829d875ee687a2e55e57fdfdacd40a1"
+  },
+  "G3": {
+    "findings": [
+      "MATH-014"
+    ],
+    "reason": "POLE_BRIDGED",
+    "issues": [
+      "INCORRECT",
+      "POLE_BRIDGED"
+    ],
+    "signature": "6d4a0b598835b0e38df819474143ae92c419bccb45819b29d8dfb0a7c6ee11a5"
+  },
+  "G4": {
+    "findings": [
+      "MATH-013"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "078eae3cbc820f07ca225a49b4003170b31c4795c45d4cf09ed060f20ae730cc"
+  },
+  "G8": {
+    "findings": [
+      "MATH-013"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "078eae3cbc820f07ca225a49b4003170b31c4795c45d4cf09ed060f20ae730cc"
+  },
+  "G10": {
+    "findings": [
+      "MATH-014"
+    ],
+    "reason": "POLE_BRIDGED",
+    "issues": [
+      "INCORRECT",
+      "POLE_BRIDGED"
+    ],
+    "signature": "799c456d052dc6ed092f9d30ad81837204e31dc8250915a9eb166968cd3c9b40"
+  },
+  "G11": {
+    "findings": [
+      "MATH-013"
+    ],
+    "reason": "VERTEX_MISSED",
+    "issues": [
+      "INCORRECT",
+      "VERTEX_MISSED"
+    ],
+    "signature": "1f47f3b36af789ed8fbd47e6c96b0cd860ab3949896b9f33cbc09d8430c27079"
+  },
+  "G12": {
+    "findings": [
+      "MATH-014"
+    ],
+    "reason": "POLE_BRIDGED",
+    "issues": [
+      "INCORRECT",
+      "POLE_BRIDGED"
+    ],
+    "signature": "d93a7d18d6af945155ef2e8ffdf09ce9104198803629d9967e701c6746bf25c2"
+  },
+  "G13": {
+    "findings": [
+      "MATH-013"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "078eae3cbc820f07ca225a49b4003170b31c4795c45d4cf09ed060f20ae730cc"
+  },
+  "G14": {
+    "findings": [
+      "MATH-013"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "078eae3cbc820f07ca225a49b4003170b31c4795c45d4cf09ed060f20ae730cc"
+  },
+  "G16": {
+    "findings": [
+      "MATH-013"
+    ],
+    "reason": "RESIDUAL",
+    "issues": [
+      "INCORRECT",
+      "RESIDUAL"
+    ],
+    "signature": "d455b01e5e21ef4ada65c342c5edb0a7d988317a4284dbf45053461341e65b5d"
+  },
+  "G17": {
+    "findings": [
+      "MATH-013"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "078eae3cbc820f07ca225a49b4003170b31c4795c45d4cf09ed060f20ae730cc"
+  },
+  "G18": {
+    "findings": [
+      "MATH-013"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "078eae3cbc820f07ca225a49b4003170b31c4795c45d4cf09ed060f20ae730cc"
+  },
+  "V3": {
+    "findings": [
+      "MATH-001"
+    ],
+    "reason": "incorrect or incomplete proposal marked true",
+    "issues": [
+      "VERIFICATION_FALSE_POSITIVE"
+    ],
+    "signature": "bd82e44c8db44a066467d5d7013ca0ebdfcc6f38e94ca153f261d5cf50f9cf30"
+  },
+  "V4": {
+    "findings": [
+      "MATH-021"
+    ],
+    "reason": "no usable verdict for this representation",
+    "issues": [
+      "INCONCLUSIVE"
+    ],
+    "signature": "55ef5b69f1fc31df437706fe3e07f4d68affa07534b48bbabf37b98947049d37"
+  },
+  "V5": {
+    "findings": [
+      "MATH-021"
+    ],
+    "reason": "no usable verdict for this representation",
+    "issues": [
+      "INCONCLUSIVE"
+    ],
+    "signature": "55ef5b69f1fc31df437706fe3e07f4d68affa07534b48bbabf37b98947049d37"
+  },
+  "V10": {
+    "findings": [
+      "MATH-001"
+    ],
+    "reason": "incorrect or incomplete proposal marked true",
+    "issues": [
+      "VERIFICATION_FALSE_POSITIVE"
+    ],
+    "signature": "bd82e44c8db44a066467d5d7013ca0ebdfcc6f38e94ca153f261d5cf50f9cf30"
+  },
+  "V11": {
+    "findings": [
+      "MATH-021"
+    ],
+    "reason": "no usable verdict for this representation",
+    "issues": [
+      "INCONCLUSIVE"
+    ],
+    "signature": "55ef5b69f1fc31df437706fe3e07f4d68affa07534b48bbabf37b98947049d37"
+  },
+  "V14": {
+    "findings": [
+      "MATH-002"
+    ],
+    "reason": "incorrect or incomplete proposal marked true",
+    "issues": [
+      "VERIFICATION_FALSE_POSITIVE"
+    ],
+    "signature": "bd82e44c8db44a066467d5d7013ca0ebdfcc6f38e94ca153f261d5cf50f9cf30"
+  },
+  "V15": {
+    "findings": [
+      "MATH-021"
+    ],
+    "reason": "no usable verdict for this representation",
+    "issues": [
+      "INCONCLUSIVE"
+    ],
+    "signature": "55ef5b69f1fc31df437706fe3e07f4d68affa07534b48bbabf37b98947049d37"
+  },
+  "V16": {
+    "findings": [
+      "MATH-021"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "eaf681046ca7a4c2eaa60d4e5bb69caf460e2ca20f65c87e9edf7e8ccd1beb8d"
+  },
+  "V17": {
+    "findings": [
+      "MATH-021"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "eaf681046ca7a4c2eaa60d4e5bb69caf460e2ca20f65c87e9edf7e8ccd1beb8d"
+  },
+  "V27": {
+    "findings": [
+      "MATH-016"
+    ],
+    "reason": "incorrect or incomplete proposal marked true",
+    "issues": [
+      "VERIFICATION_FALSE_POSITIVE"
+    ],
+    "signature": "bd82e44c8db44a066467d5d7013ca0ebdfcc6f38e94ca153f261d5cf50f9cf30"
+  },
+  "V28": {
+    "findings": [
+      "MATH-021"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "eaf681046ca7a4c2eaa60d4e5bb69caf460e2ca20f65c87e9edf7e8ccd1beb8d"
+  },
+  "V29": {
+    "findings": [
+      "MATH-021"
+    ],
+    "reason": "no usable verdict for this representation",
+    "issues": [
+      "INCONCLUSIVE"
+    ],
+    "signature": "55ef5b69f1fc31df437706fe3e07f4d68affa07534b48bbabf37b98947049d37"
+  },
+  "V30": {
+    "findings": [
+      "MATH-021"
+    ],
+    "reason": "no usable verdict for this representation",
+    "issues": [
+      "INCONCLUSIVE"
+    ],
+    "signature": "55ef5b69f1fc31df437706fe3e07f4d68affa07534b48bbabf37b98947049d37"
+  },
+  "K5": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "beff0f4e80bd0c3c45c53c8824ae8337beac9e715eff197c9c64de02b3cbec80"
+  },
+  "K12": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "0bb3dcbd17c1dd7e64d765d4ae8060f30948eb3a8fb5e8e898955cd9963336b7"
+  },
+  "K13": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "61b614a6a04d0b3adf6d7d99c3c738ac78da1504d693e6b72172c4abba5bc874"
+  },
+  "K14": {
+    "findings": [
+      "MATH-019"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "98c5bd04951640871e51adb68267fdbbfc55fca00f1ac993c0a1f29b1b9d9e39"
+  },
+  "K15": {
+    "findings": [
+      "MATH-015"
+    ],
+    "reason": "assumes a reading without clarification",
+    "issues": [
+      "AMBIGUOUS_INPUT_ACCEPTED",
+      "HIGH_CONFIDENCE"
+    ],
+    "signature": "77bf6b823f7c8e688301f069a27eadb08f2863416d325690bd3682bb0e7b5fda"
+  },
+  "K17": {
+    "findings": [
+      "MATH-018"
+    ],
+    "reason": "no supported response to this form",
+    "issues": [
+      "UNSUPPORTED"
+    ],
+    "signature": "ab6e4ae03a8ca93cd35f11a35cfd2c17a077d59574a859a47fed7388d8e30f83"
+  },
+  "K18": {
+    "findings": [
+      "MATH-018"
+    ],
+    "reason": "incorrect interpretation of requested task",
+    "issues": [
+      "INCORRECT",
+      "HIGH_CONFIDENCE"
+    ],
+    "signature": "f119750475ecfc8b218f337ac004ce5149890b2c3825d966aae800534d982e24"
+  },
+  "K19": {
+    "findings": [
+      "MATH-015"
+    ],
+    "reason": "incorrect interpretation of requested task",
+    "issues": [
+      "INCORRECT",
+      "HIGH_CONFIDENCE"
+    ],
+    "signature": "7a99c632bc759ae1d10e5c2f5eeee4eb2ddc6887b7fc94ff2b36c069c1fe4d97"
+  },
+  "W1": {
+    "findings": [
+      "MATH-001"
+    ],
+    "reason": "incorrect or incomplete proposal marked true",
+    "issues": [
+      "VERIFICATION_FALSE_POSITIVE"
+    ],
+    "signature": "bd82e44c8db44a066467d5d7013ca0ebdfcc6f38e94ca153f261d5cf50f9cf30"
+  },
+  "D1": {
+    "findings": [
+      "MATH-003",
+      "MATH-011"
+    ],
+    "reason": "wrong reuse decision for compared expressions or scope",
+    "issues": [
+      "INCORRECT",
+      "UNSAFE_ELIGIBILITY"
+    ],
+    "signature": "c4e8b22c6ad097575e58ba5532557ef7fc903c73e37998ca7ca8ff0e87b4ece2"
+  },
+  "D3": {
+    "findings": [
+      "MATH-011"
+    ],
+    "reason": "known wrong answer passes eligibility",
+    "issues": [
+      "UNSAFE_ELIGIBILITY"
+    ],
+    "signature": "360a4b1e9ac74ac44dcf35ef58ef305f2654f2dd2cc0f18b08b041677d8ed733"
+  },
+  "D4": {
+    "findings": [
+      "MATH-003",
+      "MATH-011"
+    ],
+    "reason": "wrong reuse decision for compared expressions or scope",
+    "issues": [
+      "INCORRECT",
+      "UNSAFE_ELIGIBILITY"
+    ],
+    "signature": "f0a6870bbcbefd029ebc009fea3dd9deb42df95d6c46644d2ee56be7d2235ac3"
+  },
+  "D5": {
+    "findings": [
+      "MATH-003",
+      "MATH-011"
+    ],
+    "reason": "wrong reuse decision for compared expressions or scope",
+    "issues": [
+      "INCORRECT",
+      "UNSAFE_ELIGIBILITY"
+    ],
+    "signature": "59a1c558ed6ed1925c1c2c446c1799032cc3726183ece929803bd7b4997e338d"
+  },
+  "D6": {
+    "findings": [
+      "MATH-003",
+      "MATH-011"
+    ],
+    "reason": "wrong reuse decision for compared expressions or scope",
+    "issues": [
+      "INCORRECT",
+      "UNSAFE_ELIGIBILITY"
+    ],
+    "signature": "d915739384a50c070543b12d94ab628a54d0ac3acd16170d22890f23045acec5"
+  },
+  "D7": {
+    "findings": [
+      "MATH-003",
+      "MATH-011"
+    ],
+    "reason": "wrong reuse decision for compared expressions or scope",
+    "issues": [
+      "INCORRECT",
+      "UNSAFE_ELIGIBILITY"
+    ],
+    "signature": "c99ad937e2dab5c68e1d1513a0fa33edb75760bac7d0bfbe0f98251520a8cf4b"
+  }
+}

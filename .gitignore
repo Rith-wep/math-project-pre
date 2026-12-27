@@ -1,5 +1,21 @@
 node_modules
 dist
 .env
+.env.*
+!.env.example
+*service-account*.json
+*-credentials.json
+graphite-pad-*.json
 .DS_Store
 npm-debug.log*
+backend/backups/
+
+# local editor settings and review exports
+/.vscode/
+/heritage-review/
+/Math-Vision-*.zip
+/academic-standards/ME-*/*.png
+/academic-standards/**/screenshots/
+/academic-standards/originals/
+__pycache__/
+*.pyc

@@ -1,0 +1,154 @@
+{
+  "summary": {
+    "oldCount": 427,
+    "retained": 427,
+    "checked": 427,
+    "steps": 1105,
+    "legacySteps": 17,
+    "sets": 120,
+    "contradicted": 0,
+    "corrupt": 669,
+    "accepted": 0,
+    "valid": 18,
+    "frozenAnswers": 21,
+    "rejection": 90,
+    "modes": [],
+    "supplement": [
+      {
+        "id": "T415",
+        "match": true
+      },
+      {
+        "id": "T420",
+        "match": true
+      },
+      {
+        "id": "T421",
+        "match": true
+      },
+      {
+        "id": "T423",
+        "match": true
+      },
+      {
+        "id": "T425",
+        "match": true
+      },
+      {
+        "id": "T426",
+        "match": true
+      }
+    ],
+    "changes": []
+  },
+  "exam": [
+    {
+      "q": "lim x->0 sin(13x)/x",
+      "id": "sine",
+      "domain": "radians, x≠0",
+      "w": "13",
+      "value": "13",
+      "pass": true,
+      "steps": 2
+    },
+    {
+      "q": "∫₁⁴ x³ dx",
+      "id": "bounds",
+      "domain": "[1,4]",
+      "w": "255",
+      "value": "255/4",
+      "pass": true,
+      "steps": 2
+    },
+    {
+      "q": "x^2+289=0 over C",
+      "id": "imaginary",
+      "domain": "C",
+      "w": "17",
+      "value": "-17i,17i",
+      "pass": true,
+      "steps": 2
+    },
+    {
+      "q": "binomial(5,3,1,4)",
+      "id": "trials",
+      "domain": "independent equal trials",
+      "w": "10",
+      "value": "45/512",
+      "pass": true,
+      "steps": 2
+    },
+    {
+      "q": "dot(4,3,-1,2,-5,7)",
+      "id": "scalar",
+      "domain": "R³",
+      "w": "8",
+      "value": "-14",
+      "pass": true,
+      "steps": 2
+    },
+    {
+      "q": "triangleArea(1,2,6,2,1,9)",
+      "id": "triangle",
+      "domain": "R²",
+      "w": "35",
+      "value": "35/2",
+      "pass": true,
+      "steps": 2
+    },
+    {
+      "q": "ode(9,20)",
+      "id": "characteristic",
+      "domain": "R",
+      "w": "1",
+      "value": "C1 exp(-5x)+C2 exp(-4x)",
+      "pass": true,
+      "steps": 2
+    },
+    {
+      "q": "variation(2,-8,6)",
+      "id": "quadratic",
+      "domain": "R",
+      "w": "2",
+      "value": "minimum at (2,-2)",
+      "pass": true,
+      "steps": 3
+    },
+    {
+      "q": "x^2+7x+10=0",
+      "id": "factor",
+      "domain": "R",
+      "w": "9",
+      "value": "-5,-2",
+      "pass": true,
+      "steps": 2
+    },
+    {
+      "q": "d/dx(x^8 sin(x))",
+      "id": "product",
+      "domain": "R",
+      "w": "8x^7",
+      "value": "8x^7 sin(x)+x^8 cos(x)",
+      "pass": true,
+      "steps": 2
+    },
+    {
+      "q": "mean(8,3,12,1,7)",
+      "id": "average",
+      "domain": "finite sample",
+      "w": "31",
+      "value": "31/5",
+      "pass": true,
+      "steps": 2
+    },
+    {
+      "q": "integrate cos(11x)",
+      "id": "substitution",
+      "domain": "R",
+      "w": "11",
+      "value": "sin(11x)/(11)+C",
+      "pass": true,
+      "steps": 2
+    }
+  ]
+}

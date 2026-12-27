@@ -1,0 +1,1202 @@
+[
+  {
+    "topic": "algebra",
+    "kind": "C",
+    "q": "9x^2-116x=13",
+    "answer": "-1/9,13",
+    "domain": "R",
+    "checkpoint": "Δ=13924"
+  },
+  {
+    "topic": "algebra",
+    "kind": "C",
+    "q": "solve (x+16)(x-13)=0",
+    "answer": "-16,13",
+    "domain": "R",
+    "checkpoint": "ឬ"
+  },
+  {
+    "topic": "algebra",
+    "kind": "N",
+    "q": "solve (z-12)(z-12)=0",
+    "answer": "12",
+    "domain": "R",
+    "checkpoint": "ឬ"
+  },
+  {
+    "topic": "algebra",
+    "kind": "C",
+    "q": "sqrt(x+17)=x-1",
+    "answer": "(3+sqrt(73))/2",
+    "domain": "x≥1",
+    "checkpoint": "filter"
+  },
+  {
+    "topic": "algebra",
+    "kind": "V",
+    "q": "solve at=104 over R",
+    "answer": "104/a if a≠0 else empty",
+    "domain": "a real",
+    "checkpoint": "a=0"
+  },
+  {
+    "topic": "algebra",
+    "kind": "C",
+    "q": "x + y = 27, x - y = -3",
+    "answer": "x = 12, y = 15",
+    "domain": "R²",
+    "checkpoint": "24"
+  },
+  {
+    "topic": "algebra",
+    "kind": "C",
+    "q": "(x^2-225)/(x-15)=30",
+    "answer": "empty",
+    "domain": "x≠15",
+    "checkpoint": "15"
+  },
+  {
+    "topic": "algebra",
+    "kind": "S",
+    "q": "(x+3)^2=49",
+    "answer": "-10,4",
+    "domain": "R",
+    "checkpoint": "7"
+  },
+  {
+    "topic": "algebra",
+    "kind": "M",
+    "q": "sqrt((x-5)^2)=2",
+    "answer": "3,7",
+    "domain": "R",
+    "checkpoint": "±2"
+  },
+  {
+    "topic": "algebra",
+    "kind": "M",
+    "q": "solve (x^2-9)/(x-3)=7",
+    "answer": "4",
+    "domain": "x≠3",
+    "checkpoint": "x+3"
+  },
+  {
+    "topic": "algebra",
+    "kind": "S",
+    "q": "0x+17=17",
+    "answer": "R",
+    "domain": "R",
+    "checkpoint": "identity"
+  },
+  {
+    "topic": "algebra",
+    "kind": "C",
+    "q": "sqrt(x+72)=x",
+    "answer": "9",
+    "domain": "x≥-72, require x≥0",
+    "checkpoint": "-8"
+  },
+  {
+    "topic": "inequalities",
+    "kind": "C",
+    "q": "-11x+19<52",
+    "answer": "x > -3",
+    "domain": "R",
+    "checkpoint": "33"
+  },
+  {
+    "topic": "inequalities",
+    "kind": "C",
+    "q": "13x-4>48",
+    "answer": "x > 4",
+    "domain": "R",
+    "checkpoint": "52"
+  },
+  {
+    "topic": "inequalities",
+    "kind": "N",
+    "q": "-12*x-13>23",
+    "answer": "x < -3",
+    "domain": "R",
+    "checkpoint": "36"
+  },
+  {
+    "topic": "inequalities",
+    "kind": "C",
+    "q": "x^2<529",
+    "answer": "(-23,23)",
+    "domain": "R",
+    "checkpoint": "23"
+  },
+  {
+    "topic": "inequalities",
+    "kind": "N",
+    "q": "x²<961",
+    "answer": "(-31,31)",
+    "domain": "R",
+    "checkpoint": "31"
+  },
+  {
+    "topic": "inequalities",
+    "kind": "S",
+    "q": "(x-3)(x+4)<0",
+    "answer": "(-4,3)",
+    "domain": "R",
+    "checkpoint": "sign"
+  },
+  {
+    "topic": "inequalities",
+    "kind": "S",
+    "q": "|x+2|<7",
+    "answer": "(-9,5)",
+    "domain": "R",
+    "checkpoint": "7"
+  },
+  {
+    "topic": "inequalities",
+    "kind": "M",
+    "q": "1/(x-4)>1",
+    "answer": "(4,5)",
+    "domain": "x≠4",
+    "checkpoint": "sign"
+  },
+  {
+    "topic": "inequalities",
+    "kind": "M",
+    "q": "sqrt(x+7)<3",
+    "answer": "[-7,2)",
+    "domain": "x≥-7",
+    "checkpoint": "square"
+  },
+  {
+    "topic": "inequalities",
+    "kind": "S",
+    "q": "0x+8<3",
+    "answer": "empty",
+    "domain": "R",
+    "checkpoint": "8"
+  },
+  {
+    "topic": "inequalities",
+    "kind": "V",
+    "q": "-6t+8>20",
+    "answer": "t < -2",
+    "domain": "R",
+    "checkpoint": "12"
+  },
+  {
+    "topic": "inequalities",
+    "kind": "C",
+    "q": "17x+14<16",
+    "answer": "x < 2/17",
+    "domain": "R",
+    "checkpoint": "2"
+  },
+  {
+    "topic": "limits",
+    "kind": "C",
+    "q": "lim x->0 sin(27x)/(45x)",
+    "answer": "3/5",
+    "domain": "radians, x≠0",
+    "checkpoint": "sin"
+  },
+  {
+    "topic": "limits",
+    "kind": "N",
+    "q": "lim x->0 sin(-25x)/(-5x)",
+    "answer": "5",
+    "domain": "radians, x≠0",
+    "checkpoint": "sin"
+  },
+  {
+    "topic": "limits",
+    "kind": "C",
+    "q": "lim x->121 (sqrt(x)-11)/(x-121)",
+    "answer": "1/22",
+    "domain": "x≥0, x≠121",
+    "checkpoint": "√"
+  },
+  {
+    "topic": "limits",
+    "kind": "C",
+    "q": "lim x->0 (sqrt(1+66x)-1)/x",
+    "answer": "33",
+    "domain": "1+66x≥0, x≠0",
+    "checkpoint": "√"
+  },
+  {
+    "topic": "limits",
+    "kind": "C",
+    "q": "lim x->17 (x^3-4913)/(x-17)",
+    "answer": "867",
+    "domain": "x≠17",
+    "checkpoint": "x²"
+  },
+  {
+    "topic": "limits",
+    "kind": "C",
+    "q": "lim x->0 (1-cos(23x))/x^2",
+    "answer": "529/2",
+    "domain": "radians, x≠0",
+    "checkpoint": "sin"
+  },
+  {
+    "topic": "limits",
+    "kind": "C",
+    "q": "continuous at 14: f(x)=(x^2-196)/(x-14), f(14)=k",
+    "answer": "k=28",
+    "domain": "x≠14 for quotient",
+    "checkpoint": "14"
+  },
+  {
+    "topic": "limits",
+    "kind": "C",
+    "q": "lim x->0 abs(12x)/x",
+    "answer": "DNE",
+    "domain": "x≠0",
+    "checkpoint": "-12"
+  },
+  {
+    "topic": "limits",
+    "kind": "M",
+    "q": "lim x->0 (sin(7x))^2/x^2",
+    "answer": "49",
+    "domain": "radians, x≠0",
+    "checkpoint": "7"
+  },
+  {
+    "topic": "limits",
+    "kind": "M",
+    "q": "lim x->0 (sqrt(1+sin(6x))-1)/x",
+    "answer": "3",
+    "domain": "radians, x≠0",
+    "checkpoint": "conjugate"
+  },
+  {
+    "topic": "limits",
+    "kind": "S",
+    "q": "lim x->0 (exp(4x)-1)/x",
+    "answer": "4",
+    "domain": "x≠0",
+    "checkpoint": "4"
+  },
+  {
+    "topic": "limits",
+    "kind": "C",
+    "q": "lim x->0 sin(54x)/sin(72x)",
+    "answer": "3/4",
+    "domain": "radians, x≠0",
+    "checkpoint": "sin"
+  },
+  {
+    "topic": "derivatives",
+    "kind": "C",
+    "q": "d/dx(x^38 cos(x))",
+    "answer": "38x^37 cos(x)-x^38 sin(x)",
+    "domain": "R",
+    "checkpoint": "38x^37"
+  },
+  {
+    "topic": "derivatives",
+    "kind": "C",
+    "q": "d/dx(x^72 sin(x))",
+    "answer": "72x^71 sin(x)+x^72 cos(x)",
+    "domain": "R",
+    "checkpoint": "72x^71"
+  },
+  {
+    "topic": "derivatives",
+    "kind": "C",
+    "q": "d/dx(13*x^6-17)",
+    "answer": "78x^5",
+    "domain": "R",
+    "checkpoint": "78"
+  },
+  {
+    "topic": "derivatives",
+    "kind": "C",
+    "q": "d/dx(sqrt(11x-33))",
+    "answer": "11/(2 sqrt(11x-33))",
+    "domain": "x>3",
+    "checkpoint": "2y"
+  },
+  {
+    "topic": "derivatives",
+    "kind": "C",
+    "q": "tangent y=x^3-9x at x=4",
+    "answer": "y=39x-128",
+    "domain": "R",
+    "checkpoint": "39"
+  },
+  {
+    "topic": "derivatives",
+    "kind": "C",
+    "q": "tangent(3,-5,17,-2)",
+    "answer": "y=-17x+(5)",
+    "domain": "R",
+    "checkpoint": "-17"
+  },
+  {
+    "topic": "derivatives",
+    "kind": "N",
+    "q": "រកដេរីវេ x^26 cos(x)",
+    "answer": "26x^25 cos(x)-x^26 sin(x)",
+    "domain": "R",
+    "checkpoint": "26x^25"
+  },
+  {
+    "topic": "derivatives",
+    "kind": "M",
+    "q": "d/dx(sin(x^2))",
+    "answer": "2x cos(x^2)",
+    "domain": "R",
+    "checkpoint": "2x"
+  },
+  {
+    "topic": "derivatives",
+    "kind": "M",
+    "q": "d/dx(x^2 exp(3x))",
+    "answer": "exp(3x)(2x+3x^2)",
+    "domain": "R",
+    "checkpoint": "3"
+  },
+  {
+    "topic": "derivatives",
+    "kind": "S",
+    "q": "d/dx(ln(x-11))",
+    "answer": "1/(x-11)",
+    "domain": "x>11",
+    "checkpoint": "11"
+  },
+  {
+    "topic": "derivatives",
+    "kind": "M",
+    "q": "d/dx(sqrt(1+x^2))",
+    "answer": "x/sqrt(1+x^2)",
+    "domain": "R",
+    "checkpoint": "2x"
+  },
+  {
+    "topic": "derivatives",
+    "kind": "V",
+    "q": "d/dt(t^6+13)",
+    "answer": "6t^5",
+    "domain": "R",
+    "checkpoint": "6"
+  },
+  {
+    "topic": "integration",
+    "kind": "C",
+    "q": "∫ 18x dx",
+    "answer": "9x^{2} + C",
+    "domain": "R",
+    "checkpoint": "18"
+  },
+  {
+    "topic": "integration",
+    "kind": "C",
+    "q": "integrate x^2 from -6 to 7",
+    "answer": "559/3",
+    "domain": "[-6,7]",
+    "checkpoint": "216"
+  },
+  {
+    "topic": "integration",
+    "kind": "C",
+    "q": "integrate 1/x from -15 to 6",
+    "answer": "divergent",
+    "domain": "x≠0",
+    "checkpoint": "ln"
+  },
+  {
+    "topic": "integration",
+    "kind": "C",
+    "q": "integrate 1/(x+37)",
+    "answer": "ln|x+37|+C",
+    "domain": "x≠-37",
+    "checkpoint": "du"
+  },
+  {
+    "topic": "integration",
+    "kind": "C",
+    "q": "integrate 22x/(11x^2+9)",
+    "answer": "ln(11x^2+9)+C",
+    "domain": "R",
+    "checkpoint": "22x"
+  },
+  {
+    "topic": "integration",
+    "kind": "C",
+    "q": "integrate x exp(13x)",
+    "answer": "exp(13x)(13x-1)/169+C",
+    "domain": "R",
+    "checkpoint": "uv"
+  },
+  {
+    "topic": "integration",
+    "kind": "C",
+    "q": "integrate cos(57x)",
+    "answer": "sin(57x)/(57)+C",
+    "domain": "R",
+    "checkpoint": "57"
+  },
+  {
+    "topic": "integration",
+    "kind": "N",
+    "q": "គណនាអាំងតេក្រាល cos(39x)",
+    "answer": "sin(39x)/(39)+C",
+    "domain": "R",
+    "checkpoint": "39"
+  },
+  {
+    "topic": "integration",
+    "kind": "M",
+    "q": "integrate 2x cos(x^2)",
+    "answer": "sin(x^2)+C",
+    "domain": "R",
+    "checkpoint": "2x"
+  },
+  {
+    "topic": "integration",
+    "kind": "M",
+    "q": "integrate x ln(x)",
+    "answer": "x^2 ln(x)/2-x^2/4+C",
+    "domain": "x>0",
+    "checkpoint": "parts"
+  },
+  {
+    "topic": "integration",
+    "kind": "S",
+    "q": "integrate 1/(1+x^2)",
+    "answer": "atan(x)+C",
+    "domain": "R",
+    "checkpoint": "atan"
+  },
+  {
+    "topic": "integration",
+    "kind": "S",
+    "q": "integrate abs(x) from -4 to 3",
+    "answer": "25/2",
+    "domain": "[-4,3]",
+    "checkpoint": "split"
+  },
+  {
+    "topic": "complex",
+    "kind": "C",
+    "q": "z^2=-2401 over C",
+    "answer": "-49i,49i",
+    "domain": "C",
+    "checkpoint": "49i"
+  },
+  {
+    "topic": "complex",
+    "kind": "C",
+    "q": "x^2=324 over C",
+    "answer": "-18,18",
+    "domain": "C",
+    "checkpoint": "18"
+  },
+  {
+    "topic": "complex",
+    "kind": "C",
+    "q": "x^2+2704=0 over C",
+    "answer": "-52i,52i",
+    "domain": "C",
+    "checkpoint": "52i"
+  },
+  {
+    "topic": "complex",
+    "kind": "C",
+    "q": "(7+6i)/(3-i)",
+    "answer": "3/2+5i/2",
+    "domain": "C",
+    "checkpoint": "10"
+  },
+  {
+    "topic": "complex",
+    "kind": "C",
+    "q": "(8+1i)/(2-i)",
+    "answer": "3+2i",
+    "domain": "C",
+    "checkpoint": "5"
+  },
+  {
+    "topic": "complex",
+    "kind": "V",
+    "q": "t^2=-2809 over C",
+    "answer": "-53i,53i",
+    "domain": "C",
+    "checkpoint": "53i"
+  },
+  {
+    "topic": "complex",
+    "kind": "S",
+    "q": "z^2=0 over C",
+    "answer": "0",
+    "domain": "C",
+    "checkpoint": "zero"
+  },
+  {
+    "topic": "complex",
+    "kind": "M",
+    "q": "(1+i)^4",
+    "answer": "-4",
+    "domain": "C",
+    "checkpoint": "2i"
+  },
+  {
+    "topic": "complex",
+    "kind": "M",
+    "q": "solve z^2-2z+5=0 over C",
+    "answer": "1-2i,1+2i",
+    "domain": "C",
+    "checkpoint": "discriminant"
+  },
+  {
+    "topic": "complex",
+    "kind": "S",
+    "q": "abs(5-12i)",
+    "answer": "13",
+    "domain": "C",
+    "checkpoint": "169"
+  },
+  {
+    "topic": "complex",
+    "kind": "M",
+    "q": "z+conj(z)=8, Im(z)=3",
+    "answer": "4+3i",
+    "domain": "C",
+    "checkpoint": "4"
+  },
+  {
+    "topic": "complex",
+    "kind": "S",
+    "q": "(2-3i)(2+3i)",
+    "answer": "13",
+    "domain": "C",
+    "checkpoint": "9"
+  },
+  {
+    "topic": "geometry",
+    "kind": "C",
+    "q": "dot(11,-2,5,-4,6,7)",
+    "answer": "-21",
+    "domain": "R³",
+    "checkpoint": "11"
+  },
+  {
+    "topic": "geometry",
+    "kind": "C",
+    "q": "dot(11,-7,7,11)",
+    "answer": "0",
+    "domain": "R²",
+    "checkpoint": "11"
+  },
+  {
+    "topic": "geometry",
+    "kind": "C",
+    "q": "cross(3,1,2,4,2,1)",
+    "answer": "-3,5,2",
+    "domain": "R³",
+    "checkpoint": "3"
+  },
+  {
+    "topic": "geometry",
+    "kind": "C",
+    "q": "triangleArea(2,5,5,5,2,12)",
+    "answer": "21/2",
+    "domain": "R²",
+    "checkpoint": "21"
+  },
+  {
+    "topic": "geometry",
+    "kind": "C",
+    "q": "triangleArea(1,3,2,6,3,9)",
+    "answer": "0",
+    "domain": "R²",
+    "checkpoint": "0"
+  },
+  {
+    "topic": "geometry",
+    "kind": "C",
+    "q": "distance from (5,-2) to line 8x+15y=44",
+    "answer": "2",
+    "domain": "R²",
+    "checkpoint": "17"
+  },
+  {
+    "topic": "geometry",
+    "kind": "C",
+    "q": "distance from (6,1) to line 3x+4y=22",
+    "answer": "0",
+    "domain": "R²",
+    "checkpoint": "5"
+  },
+  {
+    "topic": "geometry",
+    "kind": "C",
+    "q": "midpoint(-13,4,5,12)",
+    "answer": "(-4,8)",
+    "domain": "R²",
+    "checkpoint": "-8"
+  },
+  {
+    "topic": "geometry",
+    "kind": "C",
+    "q": "dist(-4,5,1,17)",
+    "answer": "13",
+    "domain": "R²",
+    "checkpoint": "169"
+  },
+  {
+    "topic": "geometry",
+    "kind": "M",
+    "q": "distance from (5,7) to line through (0,0),(3,4)",
+    "answer": "1/5",
+    "domain": "R²",
+    "checkpoint": "5"
+  },
+  {
+    "topic": "geometry",
+    "kind": "S",
+    "q": "norm((3,-4,12))",
+    "answer": "13",
+    "domain": "R³",
+    "checkpoint": "169"
+  },
+  {
+    "topic": "geometry",
+    "kind": "S",
+    "q": "line through (2,5) and (2,9)",
+    "answer": "x=2",
+    "domain": "R²",
+    "checkpoint": "vertical"
+  },
+  {
+    "topic": "probability",
+    "kind": "C",
+    "q": "two draws without replacement from 11 red and 5 blue, both red?",
+    "answer": "11/24",
+    "domain": "without replacement",
+    "checkpoint": "10/15"
+  },
+  {
+    "topic": "probability",
+    "kind": "C",
+    "q": "two draws without replacement from 1 red and 12 blue, both red?",
+    "answer": "0",
+    "domain": "without replacement",
+    "checkpoint": "0/12"
+  },
+  {
+    "topic": "probability",
+    "kind": "C",
+    "q": "binomial(7,3,1,2)",
+    "answer": "35/128",
+    "domain": "independent equal trials",
+    "checkpoint": "35"
+  },
+  {
+    "topic": "probability",
+    "kind": "C",
+    "q": "binomial(6,6,1,3)",
+    "answer": "1/729",
+    "domain": "independent equal trials",
+    "checkpoint": "6"
+  },
+  {
+    "topic": "probability",
+    "kind": "C",
+    "q": "mean(11,0,-3,7,8)",
+    "answer": "23/5",
+    "domain": "finite sample",
+    "checkpoint": "23"
+  },
+  {
+    "topic": "probability",
+    "kind": "C",
+    "q": "mean(23,23,23,23)",
+    "answer": "23",
+    "domain": "finite sample",
+    "checkpoint": "92"
+  },
+  {
+    "topic": "probability",
+    "kind": "C",
+    "q": "choose(13,3)",
+    "answer": "286",
+    "domain": "unordered without replacement",
+    "checkpoint": "1716"
+  },
+  {
+    "topic": "probability",
+    "kind": "C",
+    "q": "perm(8,4)",
+    "answer": "1680",
+    "domain": "ordered without replacement",
+    "checkpoint": "4"
+  },
+  {
+    "topic": "probability",
+    "kind": "S",
+    "q": "median(6,4,7,9)",
+    "answer": "13/2",
+    "domain": "finite sample",
+    "checkpoint": "sort"
+  },
+  {
+    "topic": "probability",
+    "kind": "M",
+    "q": "two draws without replacement from 5 red and 7 blue, exactly one red?",
+    "answer": "35/66",
+    "domain": "without replacement",
+    "checkpoint": "order"
+  },
+  {
+    "topic": "probability",
+    "kind": "S",
+    "q": "variance(4,7,10) population",
+    "answer": "6",
+    "domain": "finite sample",
+    "checkpoint": "7"
+  },
+  {
+    "topic": "probability",
+    "kind": "M",
+    "q": "mean(1,2,3,x)=7",
+    "answer": "22",
+    "domain": "R",
+    "checkpoint": "28"
+  },
+  {
+    "topic": "ode",
+    "kind": "C",
+    "q": "y'+13y=0, y(0)=6",
+    "answer": "6exp(-13x)",
+    "domain": "R",
+    "checkpoint": "y(0)"
+  },
+  {
+    "topic": "ode",
+    "kind": "C",
+    "q": "y'+15y=0, y(0)=-8",
+    "answer": "-8exp(-15x)",
+    "domain": "R",
+    "checkpoint": "y(0)"
+  },
+  {
+    "topic": "ode",
+    "kind": "C",
+    "q": "y''+22y'+121y=0",
+    "answer": "(C1+C2 x)exp(-11x)",
+    "domain": "R",
+    "checkpoint": "-11"
+  },
+  {
+    "topic": "ode",
+    "kind": "C",
+    "q": "ode(19,78)",
+    "answer": "C1 exp(-13x)+C2 exp(-6x)",
+    "domain": "R",
+    "checkpoint": "49"
+  },
+  {
+    "topic": "ode",
+    "kind": "C",
+    "q": "ode(24,144)",
+    "answer": "(C1+C2 x) exp(-12x)",
+    "domain": "R",
+    "checkpoint": "-12"
+  },
+  {
+    "topic": "ode",
+    "kind": "C",
+    "q": "firstOrder(5,15,7)",
+    "answer": "3+(4)exp(-5x)",
+    "domain": "R",
+    "checkpoint": "3"
+  },
+  {
+    "topic": "ode",
+    "kind": "C",
+    "q": "firstOrder(4,20,5)",
+    "answer": "5+(0)exp(-4x)",
+    "domain": "R",
+    "checkpoint": "5"
+  },
+  {
+    "topic": "ode",
+    "kind": "C",
+    "q": "ode(75,1406)",
+    "answer": "C1 exp(-38x)+C2 exp(-37x)",
+    "domain": "R",
+    "checkpoint": "1"
+  },
+  {
+    "topic": "ode",
+    "kind": "S",
+    "q": "y''+9y=0",
+    "answer": "C1 cos(3x)+C2 sin(3x)",
+    "domain": "R",
+    "checkpoint": "3i"
+  },
+  {
+    "topic": "ode",
+    "kind": "M",
+    "q": "y''-4y=0, y(0)=0, y'(0)=4",
+    "answer": "exp(2x)-exp(-2x)",
+    "domain": "R",
+    "checkpoint": "2"
+  },
+  {
+    "topic": "ode",
+    "kind": "S",
+    "q": "y'=6x, y(1)=11",
+    "answer": "3x^2+8",
+    "domain": "R",
+    "checkpoint": "8"
+  },
+  {
+    "topic": "ode",
+    "kind": "M",
+    "q": "y'+2y=8, y(0)=1",
+    "answer": "4-3exp(-2x)",
+    "domain": "R",
+    "checkpoint": "4"
+  },
+  {
+    "topic": "analysis",
+    "kind": "C",
+    "q": "variation(-2,12,7)",
+    "answer": "maximum at (3,25)",
+    "domain": "R",
+    "checkpoint": "-4"
+  },
+  {
+    "topic": "analysis",
+    "kind": "C",
+    "q": "variation(5,-20,20)",
+    "answer": "minimum at (2,0)",
+    "domain": "R",
+    "checkpoint": "10"
+  },
+  {
+    "topic": "analysis",
+    "kind": "C",
+    "q": "variation(4,8,13)",
+    "answer": "minimum at (-1,9)",
+    "domain": "R",
+    "checkpoint": "8"
+  },
+  {
+    "topic": "analysis",
+    "kind": "C",
+    "q": "variation(1,-7,2)",
+    "answer": "minimum at (7/2,-41/4)",
+    "domain": "R",
+    "checkpoint": "7/2"
+  },
+  {
+    "topic": "analysis",
+    "kind": "N",
+    "q": "សិក្សាអថេរភាពនៃអនុគមន៍ variation(-5,20,1)",
+    "answer": "maximum at (2,21)",
+    "domain": "R",
+    "checkpoint": "-10"
+  },
+  {
+    "topic": "analysis",
+    "kind": "C",
+    "q": "study f(x)=(x+17)/(x-11): domain and variation",
+    "answer": "decreasing on each interval",
+    "domain": "x≠11",
+    "checkpoint": "28"
+  },
+  {
+    "topic": "analysis",
+    "kind": "C",
+    "q": "study f(x)=ln(x-14): domain and variation",
+    "answer": "increasing",
+    "domain": "x>14",
+    "checkpoint": "14"
+  },
+  {
+    "topic": "analysis",
+    "kind": "S",
+    "q": "study f(x)=exp(-3x): domain and variation",
+    "answer": "decreasing",
+    "domain": "R",
+    "checkpoint": "-3"
+  },
+  {
+    "topic": "analysis",
+    "kind": "M",
+    "q": "study f(x)=x^3-12x: critical points",
+    "answer": "-2,2",
+    "domain": "R",
+    "checkpoint": "3x²"
+  },
+  {
+    "topic": "analysis",
+    "kind": "S",
+    "q": "variation(0,7,5)",
+    "answer": "increasing",
+    "domain": "R",
+    "checkpoint": "7"
+  },
+  {
+    "topic": "analysis",
+    "kind": "M",
+    "q": "study f(x)=ln(x^2-1): domain and variation",
+    "answer": "decreasing left, increasing right",
+    "domain": "|x|>1",
+    "checkpoint": "2x"
+  },
+  {
+    "topic": "analysis",
+    "kind": "S",
+    "q": "study f(x)=sqrt(8-x): domain and variation",
+    "answer": "decreasing",
+    "domain": "x≤8",
+    "checkpoint": "8"
+  },
+  {
+    "topic": "khmer",
+    "kind": "C",
+    "q": "មានសៀវភៅ ២៣ ក្បាល ទិញបន្ថែម ១៧ ក្បាល តើសរុបប៉ុន្មាន?",
+    "answer": "40 ក្បាល",
+    "domain": "N",
+    "checkpoint": "23+17"
+  },
+  {
+    "topic": "khmer",
+    "kind": "N",
+    "q": "មានសៀវភៅ 32 ក្បាល បានទិញបន្ថែម ១១ ក្បាល សរុបប៉ុន្មាន?",
+    "answer": "43 ក្បាល",
+    "domain": "N",
+    "checkpoint": "32+11"
+  },
+  {
+    "topic": "khmer",
+    "kind": "C",
+    "q": "សៀវភៅ ៤៣ ក្បាល ចែកឱ្យមិត្ត ២៦ ក្បាល នៅសល់ប៉ុន្មាន?",
+    "answer": "17 ក្បាល",
+    "domain": "N",
+    "checkpoint": "43-26"
+  },
+  {
+    "topic": "khmer",
+    "kind": "N",
+    "q": "មានខ្មៅដៃ ២៩ ដើម ឱ្យមិត្ត ៩ ដើម តើនៅសល់ប៉ុន្មាន?",
+    "answer": "20 ដើម",
+    "domain": "N",
+    "checkpoint": "29-9"
+  },
+  {
+    "topic": "khmer",
+    "kind": "N",
+    "q": "សៀវភៅ ១៣ ក្បាល លក់ចេញ ១៣ ក្បាល នៅសល់ប៉ុន្មាន?",
+    "answer": "0 ក្បាល",
+    "domain": "N",
+    "checkpoint": "13-13"
+  },
+  {
+    "topic": "khmer",
+    "kind": "C",
+    "q": "ចូរគណនា ១៨+៦×៧",
+    "answer": "60",
+    "domain": "R",
+    "checkpoint": "42"
+  },
+  {
+    "topic": "khmer",
+    "kind": "C",
+    "q": "ដោះស្រាយសមីការ x^2=៣៦១ បើ x<0",
+    "answer": "-19",
+    "domain": "x<0",
+    "checkpoint": "19"
+  },
+  {
+    "topic": "khmer",
+    "kind": "N",
+    "q": "សូមរកលីមីត lim x->0 sin(៥៦x)/x",
+    "answer": "56",
+    "domain": "radians, x≠0",
+    "checkpoint": "56"
+  },
+  {
+    "topic": "khmer",
+    "kind": "S",
+    "q": "សៀវភៅមួយក្បាលថ្លៃ ២០០០ រៀល។ តើ ៤ ក្បាលថ្លៃប៉ុន្មាន?",
+    "answer": "8000 រៀល",
+    "domain": "N",
+    "checkpoint": "4"
+  },
+  {
+    "topic": "khmer",
+    "kind": "M",
+    "q": "មានសៀវភៅ ២០ ក្បាល ទិញបន្ថែម ៣ ក្បាល លក់ចេញ ៥ ក្បាល នៅសល់ប៉ុន្មាន?",
+    "answer": "18 ក្បាល",
+    "domain": "N",
+    "checkpoint": "23"
+  },
+  {
+    "topic": "khmer",
+    "kind": "S",
+    "q": "តើពាក់កណ្តាលនៃ ៣៦ ស្មើប៉ុន្មាន?",
+    "answer": "18",
+    "domain": "N",
+    "checkpoint": "2"
+  },
+  {
+    "topic": "khmer",
+    "kind": "S",
+    "q": "មានក្រូច ៣០ ផ្លែ ចែកស្មើគ្នាឱ្យកុមារ ៦ នាក់។ ម្នាក់បានប៉ុន្មានផ្លែ?",
+    "answer": "5 ផ្លែ",
+    "domain": "N",
+    "checkpoint": "6"
+  },
+  {
+    "topic": "multipart",
+    "kind": "C",
+    "q": "ក) គណនា ២៧+៨ ខ) យកលទ្ធផល ក ចែក ៥",
+    "answer": "35;7",
+    "domain": "per part",
+    "checkpoint": "35"
+  },
+  {
+    "topic": "multipart",
+    "kind": "N",
+    "q": "ក) គណនា ៣១+២ ខ) ប្រើលទ្ធផល ក ចែកនឹង ៤",
+    "answer": "33;33/4",
+    "domain": "per part",
+    "checkpoint": "33"
+  },
+  {
+    "topic": "multipart",
+    "kind": "C",
+    "q": "f(x)=x^2+14 ក) រក f(-3) ខ) យកលទ្ធផល ក ដក ២១",
+    "answer": "23;2",
+    "domain": "R",
+    "checkpoint": "23"
+  },
+  {
+    "topic": "multipart",
+    "kind": "M",
+    "q": "f(x)=x^2-7 ក) រក f(៥) ខ) យកលទ្ធផល ក ចែក ៣ គ) យកលទ្ធផល ខ គុណ ៤",
+    "answer": "18;6;24",
+    "domain": "R",
+    "checkpoint": "18"
+  },
+  {
+    "topic": "multipart",
+    "kind": "M",
+    "q": "ក) គណនា ៣×៧ ខ) គណនា ២×៨ គ) យកលទ្ធផល ក បូក ២",
+    "answer": "21;16;23",
+    "domain": "per part",
+    "checkpoint": "21"
+  },
+  {
+    "topic": "multipart",
+    "kind": "M",
+    "q": "ក) គណនា ៤៣+៥ ខ) យកលទ្ធផល ក ចែក ៦ គ) យកលទ្ធផល ខ ដក ៣ ឃ) គណនា ៥×៧",
+    "answer": "48;8;5;35",
+    "domain": "per part",
+    "checkpoint": "48"
+  },
+  {
+    "topic": "multipart",
+    "kind": "M",
+    "q": "ក) គណនា ១៦+១ ខ) យកលទ្ធផល ក ចែក ២ គ) យកលទ្ធផល ខ គុណ ២",
+    "answer": "17;17/2;17",
+    "domain": "per part",
+    "checkpoint": "17"
+  },
+  {
+    "topic": "multipart",
+    "kind": "C",
+    "q": "f(x)=x^2+34 ក) រក f(០) ខ) រក f(៦)",
+    "answer": "34;70",
+    "domain": "R",
+    "checkpoint": "34"
+  },
+  {
+    "topic": "multipart",
+    "kind": "M",
+    "q": "ក) គណនា ៦×៩ ខ) យកលទ្ធផល ក ចែក ៩ គ) គណនា ៧×៣ ឃ) យកលទ្ធផល គ ដក ១ ង) យកលទ្ធផល ខ បូក ៣",
+    "answer": "54;6;21;20;9",
+    "domain": "per part",
+    "checkpoint": "54"
+  },
+  {
+    "topic": "multipart",
+    "kind": "S",
+    "q": "f(x)=3x+5 ក) រក f(៤) ខ) រក f(១)",
+    "answer": "17;8",
+    "domain": "R",
+    "checkpoint": "3"
+  },
+  {
+    "topic": "multipart",
+    "kind": "M",
+    "q": "ក) គណនា ៣+៦ ខ) គណនា ៧+៨ គ) រកផលបូកនៃ ក និង ខ",
+    "answer": "9;15;24",
+    "domain": "per part",
+    "checkpoint": "9"
+  },
+  {
+    "topic": "multipart",
+    "kind": "M",
+    "q": "ក) គណនា ១១+៥ ខ) រកឫសការេនៃលទ្ធផល ក",
+    "answer": "16;4",
+    "domain": "per part",
+    "checkpoint": "16"
+  },
+  {
+    "topic": "controls",
+    "kind": "I",
+    "q": "integrate 9/11x",
+    "answer": "clarify",
+    "domain": "ambiguous",
+    "checkpoint": "parentheses"
+  },
+  {
+    "topic": "controls",
+    "kind": "I",
+    "q": "12/15x",
+    "answer": "clarify",
+    "domain": "ambiguous",
+    "checkpoint": "parentheses"
+  },
+  {
+    "topic": "controls",
+    "kind": "I",
+    "q": "ក) គណនា ៣+៣ ក) គណនា ៥+៨",
+    "answer": "clarify",
+    "domain": "duplicate",
+    "checkpoint": "labels"
+  },
+  {
+    "topic": "controls",
+    "kind": "I",
+    "q": "សៀវភៅ ៧ ក្បាល លក់ចេញ ៨ ក្បាល នៅសល់ប៉ុន្មាន?",
+    "answer": "clarify",
+    "domain": "impossible",
+    "checkpoint": "nonnegative"
+  },
+  {
+    "topic": "controls",
+    "kind": "I",
+    "q": "ខ្មៅដៃ ៨ ដើម ឱ្យមិត្ត ៣ ក្បាល នៅសល់ប៉ុន្មាន?",
+    "answer": "clarify",
+    "domain": "units",
+    "checkpoint": "units"
+  },
+  {
+    "topic": "controls",
+    "kind": "I",
+    "q": "ក) គណនា ១៣+២ ខ) យកលទ្ធផល ក ចែក ០",
+    "answer": "partial",
+    "domain": "zero divisor",
+    "checkpoint": "blocked"
+  }
+]
